@@ -29,11 +29,11 @@
         private void InitializeComponent()
         {
             this.pnlSidebar = new System.Windows.Forms.Panel();
-            this.pnlContent = new System.Windows.Forms.Panel();
+            this.btnExit = new System.Windows.Forms.Button();
+            this.btnFeedback = new System.Windows.Forms.Button();
             this.btnDashboard = new System.Windows.Forms.Button();
             this.btnDestinations = new System.Windows.Forms.Button();
-            this.btnFeedback = new System.Windows.Forms.Button();
-            this.btnExit = new System.Windows.Forms.Button();
+            this.pnlContent = new System.Windows.Forms.Panel();
             this.pnlSidebar.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -49,14 +49,31 @@
             this.pnlSidebar.Size = new System.Drawing.Size(190, 720);
             this.pnlSidebar.TabIndex = 0;
             // 
-            // pnlContent
+            // btnExit
             // 
-            this.pnlContent.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.pnlContent.Location = new System.Drawing.Point(190, 0);
-            this.pnlContent.Name = "pnlContent";
-            this.pnlContent.Padding = new System.Windows.Forms.Padding(16, 0, 0, 0);
-            this.pnlContent.Size = new System.Drawing.Size(990, 720);
-            this.pnlContent.TabIndex = 1;
+            this.btnExit.FlatAppearance.BorderSize = 0;
+            this.btnExit.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnExit.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(59)))), ((int)(((byte)(47)))), ((int)(((byte)(37)))));
+            this.btnExit.Location = new System.Drawing.Point(0, 650);
+            this.btnExit.Name = "btnExit";
+            this.btnExit.Size = new System.Drawing.Size(190, 48);
+            this.btnExit.TabIndex = 3;
+            this.btnExit.Text = "Exit";
+            this.btnExit.UseVisualStyleBackColor = true;
+            this.btnExit.Click += new System.EventHandler(this.btnExit_Click);
+            // 
+            // btnFeedback
+            // 
+            this.btnFeedback.FlatAppearance.BorderSize = 0;
+            this.btnFeedback.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnFeedback.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(59)))), ((int)(((byte)(47)))), ((int)(((byte)(37)))));
+            this.btnFeedback.Location = new System.Drawing.Point(0, 166);
+            this.btnFeedback.Name = "btnFeedback";
+            this.btnFeedback.Size = new System.Drawing.Size(190, 48);
+            this.btnFeedback.TabIndex = 2;
+            this.btnFeedback.Text = "Visitor Feedback";
+            this.btnFeedback.UseVisualStyleBackColor = true;
+            this.btnFeedback.Click += new System.EventHandler(this.btnFeedback_Click);
             // 
             // btnDashboard
             // 
@@ -87,31 +104,14 @@
             this.btnDestinations.UseVisualStyleBackColor = true;
             this.btnDestinations.Click += new System.EventHandler(this.btnDestinations_Click);
             // 
-            // btnFeedback
+            // pnlContent
             // 
-            this.btnFeedback.FlatAppearance.BorderSize = 0;
-            this.btnFeedback.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnFeedback.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(59)))), ((int)(((byte)(47)))), ((int)(((byte)(37)))));
-            this.btnFeedback.Location = new System.Drawing.Point(0, 166);
-            this.btnFeedback.Name = "btnFeedback";
-            this.btnFeedback.Size = new System.Drawing.Size(190, 48);
-            this.btnFeedback.TabIndex = 2;
-            this.btnFeedback.Text = "Visitor Feedback";
-            this.btnFeedback.UseVisualStyleBackColor = true;
-            this.btnFeedback.Click += new System.EventHandler(this.btnFeedback_Click);
-            // 
-            // btnExit
-            // 
-            this.btnExit.FlatAppearance.BorderSize = 0;
-            this.btnExit.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnExit.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(59)))), ((int)(((byte)(47)))), ((int)(((byte)(37)))));
-            this.btnExit.Location = new System.Drawing.Point(0, 650);
-            this.btnExit.Name = "btnExit";
-            this.btnExit.Size = new System.Drawing.Size(190, 48);
-            this.btnExit.TabIndex = 3;
-            this.btnExit.Text = "Exit";
-            this.btnExit.UseVisualStyleBackColor = true;
-            this.btnExit.Click += new System.EventHandler(this.btnExit_Click);
+            this.pnlContent.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.pnlContent.Location = new System.Drawing.Point(190, 0);
+            this.pnlContent.Name = "pnlContent";
+            this.pnlContent.Padding = new System.Windows.Forms.Padding(12);
+            this.pnlContent.Size = new System.Drawing.Size(990, 720);
+            this.pnlContent.TabIndex = 1;
             // 
             // Form1
             // 
