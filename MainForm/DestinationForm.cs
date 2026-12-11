@@ -16,5 +16,10 @@ namespace MainForm
         {
             InitializeComponent();
         }
+
+        private void tlpToolbar_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
     }
 }
