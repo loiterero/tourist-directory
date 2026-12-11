@@ -118,5 +118,17 @@
   <ItemGroup>
     <None Include="App.config" />
   </ItemGroup>
+  <ItemGroup>
+    <Content Include="Images\Barasoain Church %28Malolos, Bulacan%29.jpg" />
+    <Content Include="Images\Bonifacio Shrine %28Manila%29.jpg" />
+    <Content Include="Images\Fort San Pedro %28Cebu City%29.jpg" />
+    <Content Include="Images\Fort Santiago.jpg" />
+    <Content Include="Images\Leyte Landing Memorial %28Palo, Leyte%29.jpg" />
+    <Content Include="Images\Mt. Samat Shrine %28Bataan%29.jpg" />
+    <Content Include="Images\Paoay Church %28Ilocos Norte%29.jpg" />
+    <Content Include="Images\Rizal Park.png" />
+    <Content Include="Images\San Agustin Church.jpg" />
+    <Content Include="Images\Vigan Historic City.jpg" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
