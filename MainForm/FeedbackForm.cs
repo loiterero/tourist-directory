@@ -21,5 +21,15 @@ namespace MainForm
         {
 
         }
+
+        private void chkAccess_CheckedChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void panel2_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
     }
 }

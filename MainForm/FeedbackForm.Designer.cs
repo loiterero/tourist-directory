@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
             this.pnlMain = new System.Windows.Forms.Label();
             this.lblReviews = new System.Windows.Forms.Label();
             this.lblRating = new System.Windows.Forms.Label();
@@ -145,12 +145,13 @@
             this.chkAccess.AutoSize = true;
             this.chkAccess.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.chkAccess.Font = new System.Drawing.Font("Cambria", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.chkAccess.Location = new System.Drawing.Point(411, 3);
+            this.chkAccess.Location = new System.Drawing.Point(112, 3);
             this.chkAccess.Name = "chkAccess";
             this.chkAccess.Size = new System.Drawing.Size(93, 27);
             this.chkAccess.TabIndex = 8;
             this.chkAccess.Text = "Easy Access";
             this.chkAccess.UseVisualStyleBackColor = true;
+            this.chkAccess.CheckedChanged += new System.EventHandler(this.chkAccess_CheckedChanged);
             // 
             // pnlTable
             // 
@@ -162,7 +163,7 @@
             this.pnlTable.Controls.Add(this.label5);
             this.pnlTable.Location = new System.Drawing.Point(6, 484);
             this.pnlTable.Name = "pnlTable";
-            this.pnlTable.Size = new System.Drawing.Size(954, 177);
+            this.pnlTable.Size = new System.Drawing.Size(928, 153);
             this.pnlTable.TabIndex = 7;
             // 
             // DGVFeedback
@@ -174,14 +175,14 @@
             this.DGVFeedback.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.DGVFeedback.BackgroundColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(245)))), ((int)(((byte)(235)))));
             this.DGVFeedback.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(213)))), ((int)(((byte)(185)))));
-            dataGridViewCellStyle3.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle3.ForeColor = System.Drawing.SystemColors.WindowText;
-            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.DGVFeedback.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle3;
+            dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(213)))), ((int)(((byte)(185)))));
+            dataGridViewCellStyle1.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle1.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle1.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle1.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle1.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.DGVFeedback.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
             this.DGVFeedback.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.DGVFeedback.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.ID,
@@ -197,7 +198,7 @@
             this.DGVFeedback.RowHeadersVisible = false;
             this.DGVFeedback.RowHeadersWidth = 51;
             this.DGVFeedback.RowTemplate.Height = 24;
-            this.DGVFeedback.Size = new System.Drawing.Size(914, 139);
+            this.DGVFeedback.Size = new System.Drawing.Size(888, 83);
             this.DGVFeedback.TabIndex = 1;
             // 
             // ID
@@ -254,7 +255,7 @@
             this.chkStaff.AutoSize = true;
             this.chkStaff.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.chkStaff.Font = new System.Drawing.Font("Cambria", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.chkStaff.Location = new System.Drawing.Point(119, 3);
+            this.chkStaff.Location = new System.Drawing.Point(327, 3);
             this.chkStaff.Name = "chkStaff";
             this.chkStaff.Size = new System.Drawing.Size(96, 27);
             this.chkStaff.TabIndex = 6;
@@ -267,7 +268,7 @@
             this.chkCrowded.AutoSize = true;
             this.chkCrowded.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.chkCrowded.Font = new System.Drawing.Font("Cambria", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.chkCrowded.Location = new System.Drawing.Point(221, 3);
+            this.chkCrowded.Location = new System.Drawing.Point(429, 3);
             this.chkCrowded.Name = "chkCrowded";
             this.chkCrowded.Size = new System.Drawing.Size(75, 27);
             this.chkCrowded.TabIndex = 5;
@@ -306,7 +307,7 @@
             this.textBox1.Location = new System.Drawing.Point(26, 215);
             this.textBox1.Multiline = true;
             this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(508, 100);
+            this.textBox1.Size = new System.Drawing.Size(489, 100);
             this.textBox1.TabIndex = 6;
             this.textBox1.Text = "Share a short suggestion or issue";
             // 
@@ -326,7 +327,7 @@
             this.chkClean.AutoSize = true;
             this.chkClean.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.chkClean.Font = new System.Drawing.Font("Cambria", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.chkClean.Location = new System.Drawing.Point(3, 3);
+            this.chkClean.Location = new System.Drawing.Point(211, 3);
             this.chkClean.Name = "chkClean";
             this.chkClean.Size = new System.Drawing.Size(110, 27);
             this.chkClean.TabIndex = 3;
@@ -335,12 +336,12 @@
             // 
             // flowLayoutPanel1
             // 
+            this.flowLayoutPanel1.Controls.Add(this.chkInfo);
+            this.flowLayoutPanel1.Controls.Add(this.chkAccess);
             this.flowLayoutPanel1.Controls.Add(this.chkClean);
             this.flowLayoutPanel1.Controls.Add(this.chkStaff);
             this.flowLayoutPanel1.Controls.Add(this.chkCrowded);
-            this.flowLayoutPanel1.Controls.Add(this.chkInfo);
-            this.flowLayoutPanel1.Controls.Add(this.chkAccess);
-            this.flowLayoutPanel1.Location = new System.Drawing.Point(26, 139);
+            this.flowLayoutPanel1.Location = new System.Drawing.Point(11, 148);
             this.flowLayoutPanel1.Name = "flowLayoutPanel1";
             this.flowLayoutPanel1.Size = new System.Drawing.Size(508, 31);
             this.flowLayoutPanel1.TabIndex = 4;
@@ -351,7 +352,7 @@
             this.chkInfo.AutoSize = true;
             this.chkInfo.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.chkInfo.Font = new System.Drawing.Font("Cambria", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.chkInfo.Location = new System.Drawing.Point(302, 3);
+            this.chkInfo.Location = new System.Drawing.Point(3, 3);
             this.chkInfo.Name = "chkInfo";
             this.chkInfo.Size = new System.Drawing.Size(103, 27);
             this.chkInfo.TabIndex = 7;
@@ -360,6 +361,8 @@
             // 
             // panel2
             // 
+            this.panel2.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.panel2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(245)))), ((int)(((byte)(235)))));
             this.panel2.Controls.Add(this.button1);
             this.panel2.Controls.Add(this.btnAdd);
@@ -369,10 +372,11 @@
             this.panel2.Controls.Add(this.label3);
             this.panel2.Controls.Add(this.label2);
             this.panel2.Controls.Add(this.label1);
-            this.panel2.Location = new System.Drawing.Point(407, 60);
+            this.panel2.Location = new System.Drawing.Point(403, 60);
             this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(553, 400);
+            this.panel2.Size = new System.Drawing.Size(530, 400);
             this.panel2.TabIndex = 6;
+            this.panel2.Paint += new System.Windows.Forms.PaintEventHandler(this.panel2_Paint);
             // 
             // label3
             // 
@@ -409,7 +413,7 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(243)))), ((int)(((byte)(235)))), ((int)(((byte)(221)))));
-            this.ClientSize = new System.Drawing.Size(972, 673);
+            this.ClientSize = new System.Drawing.Size(996, 661);
             this.Controls.Add(this.pnlMain);
             this.Controls.Add(this.pnlDestCard);
             this.Controls.Add(this.pnlTable);
