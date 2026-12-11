@@ -418,54 +418,15 @@
             this.Controls.Add(this.pnlDestCard);
             this.Controls.Add(this.pnlTable);
             this.Controls.Add(this.panel2);
+            this.ClientSize = new System.Drawing.Size(729, 562);
+            this.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.Name = "FeedbackForm";
             this.Text = "FeedbackForm";
             this.Load += new System.EventHandler(this.FeedbackForm_Load);
-            this.pnlDestCard.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.picDest)).EndInit();
-            this.pnlTable.ResumeLayout(false);
-            this.pnlTable.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.DGVFeedback)).EndInit();
-            this.flowLayoutPanel1.ResumeLayout(false);
-            this.flowLayoutPanel1.PerformLayout();
-            this.panel2.ResumeLayout(false);
-            this.panel2.PerformLayout();
             this.ResumeLayout(false);
-            this.PerformLayout();
 
         }
 
         #endregion
-
-        private System.Windows.Forms.Label pnlMain;
-        private System.Windows.Forms.Label lblReviews;
-        private System.Windows.Forms.Label lblRating;
-        private System.Windows.Forms.Label lblDestSub;
-        private System.Windows.Forms.Label lblDestName;
-        private System.Windows.Forms.Panel pnlDestCard;
-        private System.Windows.Forms.PictureBox picDest;
-        private System.Windows.Forms.CheckBox chkAccess;
-        private System.Windows.Forms.Panel pnlTable;
-        private System.Windows.Forms.DataGridView DGVFeedback;
-        private System.Windows.Forms.DataGridViewTextBoxColumn ID;
-        private System.Windows.Forms.DataGridViewTextBoxColumn Destination;
-        private System.Windows.Forms.DataGridViewTextBoxColumn Rating;
-        private System.Windows.Forms.DataGridViewTextBoxColumn Tags;
-        private System.Windows.Forms.DataGridViewTextBoxColumn Comment;
-        private System.Windows.Forms.DataGridViewButtonColumn Actions;
-        private System.Windows.Forms.Label label5;
-        private System.Windows.Forms.CheckBox chkStaff;
-        private System.Windows.Forms.CheckBox chkCrowded;
-        private System.Windows.Forms.Button button1;
-        private System.Windows.Forms.Button btnAdd;
-        private System.Windows.Forms.TextBox textBox1;
-        private System.Windows.Forms.Label label4;
-        private System.Windows.Forms.CheckBox chkClean;
-        private System.Windows.Forms.FlowLayoutPanel flowLayoutPanel1;
-        private System.Windows.Forms.CheckBox chkInfo;
-        private System.Windows.Forms.Panel panel2;
-        private System.Windows.Forms.Label label3;
-        private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.Label label1;
     }
 }

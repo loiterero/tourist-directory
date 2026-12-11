@@ -52,6 +52,12 @@
     <Compile Include="DashboardForm.Designer.cs">
       <DependentUpon>DashboardForm.cs</DependentUpon>
     </Compile>
+    <Compile Include="DestinationCard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="DestinationCard.Designer.cs">
+      <DependentUpon>DestinationCard.cs</DependentUpon>
+    </Compile>
     <Compile Include="DestinationForm.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -72,8 +78,14 @@
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="DashboardForm.dje.resx">
+      <DependentUpon>DashboardForm.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="DashboardForm.resx">
       <DependentUpon>DashboardForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DestinationCard.resx">
+      <DependentUpon>DestinationCard.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="DestinationForm.resx">
       <DependentUpon>DestinationForm.cs</DependentUpon>
