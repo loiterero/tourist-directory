@@ -81,5 +81,15 @@ namespace MainForm
                 txtContact.Text = "Contact number";
             }
         }
+
+        private void panel2_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void chkClean_CheckedChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }
