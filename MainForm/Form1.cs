@@ -68,5 +68,10 @@ namespace MainForm
                 Application.Exit();
             }
         }
+
+        private void pnlContent_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
     }
 }
