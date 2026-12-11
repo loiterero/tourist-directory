@@ -49,10 +49,10 @@
             this.txtSearch.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(254)))), ((int)(((byte)(251)))));
             this.txtSearch.Font = new System.Drawing.Font("Cambria", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtSearch.ForeColor = System.Drawing.Color.Gray;
-            this.txtSearch.Location = new System.Drawing.Point(15, 14);
+            this.txtSearch.Location = new System.Drawing.Point(16, 16);
             this.txtSearch.Multiline = true;
             this.txtSearch.Name = "txtSearch";
-            this.txtSearch.Size = new System.Drawing.Size(606, 28);
+            this.txtSearch.Size = new System.Drawing.Size(604, 28);
             this.txtSearch.TabIndex = 2;
             this.txtSearch.Tag = "";
             this.txtSearch.Text = "Search destinations by name, location or category";
@@ -67,8 +67,8 @@
             this.btnSearch.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnSearch.Font = new System.Drawing.Font("Cambria", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnSearch.ForeColor = System.Drawing.Color.White;
-            this.btnSearch.Location = new System.Drawing.Point(627, 14);
-            this.btnSearch.Margin = new System.Windows.Forms.Padding(3, 3, 3, 28);
+            this.btnSearch.Location = new System.Drawing.Point(628, 16);
+            this.btnSearch.Margin = new System.Windows.Forms.Padding(0);
             this.btnSearch.Name = "btnSearch";
             this.btnSearch.Size = new System.Drawing.Size(100, 28);
             this.btnSearch.TabIndex = 3;
@@ -87,16 +87,17 @@
             this.pnlRegistration.Controls.Add(this.txtVisitorName);
             this.pnlRegistration.Controls.Add(this.lblRegTitle);
             this.pnlRegistration.Font = new System.Drawing.Font("Cambria", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.pnlRegistration.Location = new System.Drawing.Point(15, 54);
+            this.pnlRegistration.Location = new System.Drawing.Point(16, 56);
             this.pnlRegistration.Name = "pnlRegistration";
-            this.pnlRegistration.Size = new System.Drawing.Size(712, 79);
+            this.pnlRegistration.Padding = new System.Windows.Forms.Padding(12);
+            this.pnlRegistration.Size = new System.Drawing.Size(720, 80);
             this.pnlRegistration.TabIndex = 4;
             // 
             // lblRegTitle
             // 
             this.lblRegTitle.AutoSize = true;
             this.lblRegTitle.Font = new System.Drawing.Font("Cambria", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblRegTitle.Location = new System.Drawing.Point(10, 7);
+            this.lblRegTitle.Location = new System.Drawing.Point(12, 8);
             this.lblRegTitle.Name = "lblRegTitle";
             this.lblRegTitle.Size = new System.Drawing.Size(400, 19);
             this.lblRegTitle.TabIndex = 0;
@@ -108,7 +109,7 @@
             this.txtVisitorName.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(254)))), ((int)(((byte)(251)))));
             this.txtVisitorName.Font = new System.Drawing.Font("Cambria", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtVisitorName.ForeColor = System.Drawing.Color.Gray;
-            this.txtVisitorName.Location = new System.Drawing.Point(10, 40);
+            this.txtVisitorName.Location = new System.Drawing.Point(12, 42);
             this.txtVisitorName.Multiline = true;
             this.txtVisitorName.Name = "txtVisitorName";
             this.txtVisitorName.Size = new System.Drawing.Size(160, 27);
@@ -122,7 +123,7 @@
             this.txtContact.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(254)))), ((int)(((byte)(251)))));
             this.txtContact.Font = new System.Drawing.Font("Cambria", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtContact.ForeColor = System.Drawing.Color.Gray;
-            this.txtContact.Location = new System.Drawing.Point(180, 40);
+            this.txtContact.Location = new System.Drawing.Point(180, 42);
             this.txtContact.Multiline = true;
             this.txtContact.Name = "txtContact";
             this.txtContact.Size = new System.Drawing.Size(160, 27);
@@ -139,7 +140,7 @@
             this.dtpVisitDate.CalendarTitleForeColor = System.Drawing.Color.Gray;
             this.dtpVisitDate.Cursor = System.Windows.Forms.Cursors.Default;
             this.dtpVisitDate.Font = new System.Drawing.Font("Cambria", 12F);
-            this.dtpVisitDate.Location = new System.Drawing.Point(346, 41);
+            this.dtpVisitDate.Location = new System.Drawing.Point(348, 42);
             this.dtpVisitDate.Name = "dtpVisitDate";
             this.dtpVisitDate.Size = new System.Drawing.Size(225, 26);
             this.dtpVisitDate.TabIndex = 3;
@@ -148,9 +149,9 @@
             // 
             this.nudGuests.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(254)))), ((int)(((byte)(251)))));
             this.nudGuests.Font = new System.Drawing.Font("Cambria", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.nudGuests.Location = new System.Drawing.Point(577, 41);
+            this.nudGuests.Location = new System.Drawing.Point(580, 42);
             this.nudGuests.Name = "nudGuests";
-            this.nudGuests.Size = new System.Drawing.Size(125, 26);
+            this.nudGuests.Size = new System.Drawing.Size(120, 26);
             this.nudGuests.TabIndex = 4;
             this.nudGuests.Value = new decimal(new int[] {
             1,
@@ -162,7 +163,7 @@
             // 
             this.lblCatalog.AutoSize = true;
             this.lblCatalog.Font = new System.Drawing.Font("Cambria", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblCatalog.Location = new System.Drawing.Point(12, 147);
+            this.lblCatalog.Location = new System.Drawing.Point(16, 148);
             this.lblCatalog.Name = "lblCatalog";
             this.lblCatalog.Size = new System.Drawing.Size(225, 25);
             this.lblCatalog.TabIndex = 5;
@@ -175,9 +176,9 @@
             | System.Windows.Forms.AnchorStyles.Right)));
             this.flpCatalog.AutoScroll = true;
             this.flpCatalog.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(243)))), ((int)(((byte)(234)))), ((int)(((byte)(219)))));
-            this.flpCatalog.Location = new System.Drawing.Point(15, 185);
+            this.flpCatalog.Location = new System.Drawing.Point(16, 180);
             this.flpCatalog.Name = "flpCatalog";
-            this.flpCatalog.Size = new System.Drawing.Size(710, 380);
+            this.flpCatalog.Size = new System.Drawing.Size(720, 309);
             this.flpCatalog.TabIndex = 6;
             // 
             // DashboardForm
@@ -185,7 +186,7 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 12F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(245)))), ((int)(((byte)(235)))));
-            this.ClientSize = new System.Drawing.Size(745, 505);
+            this.ClientSize = new System.Drawing.Size(752, 505);
             this.Controls.Add(this.flpCatalog);
             this.Controls.Add(this.lblCatalog);
             this.Controls.Add(this.pnlRegistration);

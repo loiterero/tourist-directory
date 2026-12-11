@@ -115,7 +115,7 @@
             this.pnlContent.Location = new System.Drawing.Point(142, 0);
             this.pnlContent.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.pnlContent.Name = "pnlContent";
-            this.pnlContent.Padding = new System.Windows.Forms.Padding(12, 0, 0, 0);
+            this.pnlContent.Padding = new System.Windows.Forms.Padding(12);
             this.pnlContent.Size = new System.Drawing.Size(742, 585);
             this.pnlContent.TabIndex = 1;
             // 
