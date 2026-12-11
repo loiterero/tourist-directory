@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
             this.pnlMain = new System.Windows.Forms.Label();
             this.lblReviews = new System.Windows.Forms.Label();
             this.lblRating = new System.Windows.Forms.Label();
@@ -112,7 +112,7 @@
             this.lblDestName.Font = new System.Drawing.Font("Cambria", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblDestName.Location = new System.Drawing.Point(16, 173);
             this.lblDestName.Name = "lblDestName";
-            this.lblDestName.Size = new System.Drawing.Size(138, 30);
+            this.lblDestName.Size = new System.Drawing.Size(183, 30);
             this.lblDestName.TabIndex = 0;
             this.lblDestName.Text = "Intramuros";
             // 
@@ -163,7 +163,7 @@
             this.pnlTable.Controls.Add(this.label5);
             this.pnlTable.Location = new System.Drawing.Point(6, 484);
             this.pnlTable.Name = "pnlTable";
-            this.pnlTable.Size = new System.Drawing.Size(928, 153);
+            this.pnlTable.Size = new System.Drawing.Size(997, 417);
             this.pnlTable.TabIndex = 7;
             // 
             // DGVFeedback
@@ -175,14 +175,14 @@
             this.DGVFeedback.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.DGVFeedback.BackgroundColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(245)))), ((int)(((byte)(235)))));
             this.DGVFeedback.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(213)))), ((int)(((byte)(185)))));
-            dataGridViewCellStyle1.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle1.ForeColor = System.Drawing.SystemColors.WindowText;
-            dataGridViewCellStyle1.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle1.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle1.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.DGVFeedback.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
+            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(213)))), ((int)(((byte)(185)))));
+            dataGridViewCellStyle2.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle2.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.DGVFeedback.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
             this.DGVFeedback.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.DGVFeedback.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.ID,
@@ -198,7 +198,7 @@
             this.DGVFeedback.RowHeadersVisible = false;
             this.DGVFeedback.RowHeadersWidth = 51;
             this.DGVFeedback.RowTemplate.Height = 24;
-            this.DGVFeedback.Size = new System.Drawing.Size(888, 83);
+            this.DGVFeedback.Size = new System.Drawing.Size(955, 464);
             this.DGVFeedback.TabIndex = 1;
             // 
             // ID
@@ -307,7 +307,7 @@
             this.textBox1.Location = new System.Drawing.Point(26, 215);
             this.textBox1.Multiline = true;
             this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(489, 100);
+            this.textBox1.Size = new System.Drawing.Size(536, 100);
             this.textBox1.TabIndex = 6;
             this.textBox1.Text = "Share a short suggestion or issue";
             // 
@@ -341,7 +341,7 @@
             this.flowLayoutPanel1.Controls.Add(this.chkClean);
             this.flowLayoutPanel1.Controls.Add(this.chkStaff);
             this.flowLayoutPanel1.Controls.Add(this.chkCrowded);
-            this.flowLayoutPanel1.Location = new System.Drawing.Point(11, 148);
+            this.flowLayoutPanel1.Location = new System.Drawing.Point(26, 148);
             this.flowLayoutPanel1.Name = "flowLayoutPanel1";
             this.flowLayoutPanel1.Size = new System.Drawing.Size(508, 31);
             this.flowLayoutPanel1.TabIndex = 4;
@@ -374,7 +374,7 @@
             this.panel2.Controls.Add(this.label1);
             this.panel2.Location = new System.Drawing.Point(403, 60);
             this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(530, 400);
+            this.panel2.Size = new System.Drawing.Size(600, 400);
             this.panel2.TabIndex = 6;
             this.panel2.Paint += new System.Windows.Forms.PaintEventHandler(this.panel2_Paint);
             // 
@@ -413,20 +413,60 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(243)))), ((int)(((byte)(235)))), ((int)(((byte)(221)))));
-            this.ClientSize = new System.Drawing.Size(996, 661);
+            this.ClientSize = new System.Drawing.Size(1029, 826);
             this.Controls.Add(this.pnlMain);
             this.Controls.Add(this.pnlDestCard);
             this.Controls.Add(this.pnlTable);
             this.Controls.Add(this.panel2);
-            this.ClientSize = new System.Drawing.Size(729, 562);
             this.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.Name = "FeedbackForm";
             this.Text = "FeedbackForm";
             this.Load += new System.EventHandler(this.FeedbackForm_Load);
+            this.pnlDestCard.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.picDest)).EndInit();
+            this.pnlTable.ResumeLayout(false);
+            this.pnlTable.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.DGVFeedback)).EndInit();
+            this.flowLayoutPanel1.ResumeLayout(false);
+            this.flowLayoutPanel1.PerformLayout();
+            this.panel2.ResumeLayout(false);
+            this.panel2.PerformLayout();
             this.ResumeLayout(false);
+            this.PerformLayout();
 
-        }
+            }
 
-        #endregion
+            #endregion
+
+            private System.Windows.Forms.Label pnlMain;
+            private System.Windows.Forms.Label lblReviews;
+            private System.Windows.Forms.Label lblRating;
+            private System.Windows.Forms.Label lblDestSub;
+            private System.Windows.Forms.Label lblDestName;
+            private System.Windows.Forms.Panel pnlDestCard;
+            private System.Windows.Forms.PictureBox picDest;
+            private System.Windows.Forms.CheckBox chkAccess;
+            private System.Windows.Forms.Panel pnlTable;
+            private System.Windows.Forms.DataGridView DGVFeedback;
+            private System.Windows.Forms.DataGridViewTextBoxColumn ID;
+            private System.Windows.Forms.DataGridViewTextBoxColumn Destination;
+            private System.Windows.Forms.DataGridViewTextBoxColumn Rating;
+            private System.Windows.Forms.DataGridViewTextBoxColumn Tags;
+            private System.Windows.Forms.DataGridViewTextBoxColumn Comment;
+            private System.Windows.Forms.DataGridViewButtonColumn Actions;
+            private System.Windows.Forms.Label label5;
+            private System.Windows.Forms.CheckBox chkStaff;
+            private System.Windows.Forms.CheckBox chkCrowded;
+            private System.Windows.Forms.Button button1;
+            private System.Windows.Forms.Button btnAdd;
+            private System.Windows.Forms.TextBox textBox1;
+            private System.Windows.Forms.Label label4;
+            private System.Windows.Forms.CheckBox chkClean;
+            private System.Windows.Forms.FlowLayoutPanel flowLayoutPanel1;
+            private System.Windows.Forms.CheckBox chkInfo;
+            private System.Windows.Forms.Panel panel2;
+            private System.Windows.Forms.Label label3;
+            private System.Windows.Forms.Label label2;
+            private System.Windows.Forms.Label label1;
     }
 }

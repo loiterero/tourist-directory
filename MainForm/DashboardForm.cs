@@ -91,5 +91,10 @@ namespace MainForm
         {
 
         }
+
+        private void txtContact_TextChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }

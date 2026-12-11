@@ -116,6 +116,7 @@
             this.txtContact.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(254)))), ((int)(((byte)(251)))));
             this.txtContact.ForeColor = System.Drawing.Color.Gray;
             this.txtContact.Name = "txtContact";
+            this.txtContact.TextChanged += new System.EventHandler(this.txtContact_TextChanged);
             this.txtContact.Enter += new System.EventHandler(this.txtContact_Enter);
             this.txtContact.Leave += new System.EventHandler(this.txtContact_Leave);
             // 
