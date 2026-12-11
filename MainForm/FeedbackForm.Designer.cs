@@ -38,6 +38,7 @@
             this.ClientSize = new System.Drawing.Size(972, 673);
             this.Name = "FeedbackForm";
             this.Text = "FeedbackForm";
+            this.Load += new System.EventHandler(this.FeedbackForm_Load);
             this.ResumeLayout(false);
 
         }
