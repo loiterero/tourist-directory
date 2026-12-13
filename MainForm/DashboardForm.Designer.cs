@@ -29,6 +29,9 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(DashboardForm));
+            this.tlpDashboard = new System.Windows.Forms.TableLayoutPanel();
+            this.tlpSearch = new System.Windows.Forms.TableLayoutPanel();
+            this.tlpRegistrationFields = new System.Windows.Forms.TableLayoutPanel();
             this.txtSearch = new System.Windows.Forms.TextBox();
             this.btnSearch = new System.Windows.Forms.Button();
             this.btnRegistered = new System.Windows.Forms.Button();
@@ -94,12 +97,11 @@
             resources.ApplyResources(this.pnlRegistration, "pnlRegistration");
             this.pnlRegistration.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(245)))), ((int)(((byte)(235)))));
             this.pnlRegistration.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.pnlRegistration.Controls.Add(this.numGuests);
-            this.pnlRegistration.Controls.Add(this.dtpVisitDate);
-            this.pnlRegistration.Controls.Add(this.txtContact);
-            this.pnlRegistration.Controls.Add(this.txtVisitorName);
-            this.pnlRegistration.Controls.Add(this.lblRegTitle);
+            this.pnlRegistration.Controls.Clear();
             this.pnlRegistration.Name = "pnlRegistration";
+            this.pnlRegistration.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlRegistration.Margin = new System.Windows.Forms.Padding(0, 0, 0, 8);
+            this.pnlRegistration.Padding = new System.Windows.Forms.Padding(8);
             // 
             // numGuests
             // 
@@ -171,6 +173,10 @@
             this.flpCatalog.Controls.Add(this.destinationCard5);
             this.flpCatalog.Controls.Add(this.destinationCard6);
             this.flpCatalog.Name = "flpCatalog";
+            this.flpCatalog.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.flpCatalog.Margin = new System.Windows.Forms.Padding(0);
+            this.flpCatalog.AutoScroll = true;
+            this.flpCatalog.WrapContents = true;
             // 
             // destinationCard1
             // 
@@ -298,21 +304,96 @@
             this.destinationCard6.Name = "destinationCard6";
             this.destinationCard6.Photo = null;
             // 
+            // tlpSearch
+            // 
+            this.tlpSearch.ColumnCount = 3;
+            this.tlpSearch.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            this.tlpSearch.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 110F));
+            this.tlpSearch.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 180F));
+            this.tlpSearch.RowCount = 1;
+            this.tlpSearch.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            this.tlpSearch.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.tlpSearch.Margin = new System.Windows.Forms.Padding(0, 0, 0, 8);
+            this.tlpSearch.Name = "tlpSearch";
+            this.txtSearch.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.txtSearch.Margin = new System.Windows.Forms.Padding(0, 0, 8, 0);
+            this.btnSearch.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.btnSearch.Margin = new System.Windows.Forms.Padding(0, 0, 8, 0);
+            this.btnRegistered.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.btnRegistered.Margin = new System.Windows.Forms.Padding(0);
+            this.tlpSearch.Controls.Add(this.txtSearch, 0, 0);
+            this.tlpSearch.Controls.Add(this.btnSearch, 1, 0);
+            this.tlpSearch.Controls.Add(this.btnRegistered, 2, 0);
+            // 
+            // tlpRegistrationFields
+            // 
+            this.tlpRegistrationFields.ColumnCount = 4;
+            this.tlpRegistrationFields.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 34F));
+            this.tlpRegistrationFields.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 28F));
+            this.tlpRegistrationFields.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 25F));
+            this.tlpRegistrationFields.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 13F));
+            this.tlpRegistrationFields.RowCount = 2;
+            this.tlpRegistrationFields.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 26F));
+            this.tlpRegistrationFields.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            this.tlpRegistrationFields.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.tlpRegistrationFields.Margin = new System.Windows.Forms.Padding(0);
+            this.tlpRegistrationFields.Name = "tlpRegistrationFields";
+            this.lblRegTitle.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.lblRegTitle.AutoSize = false;
+            this.lblRegTitle.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.lblRegTitle.Margin = new System.Windows.Forms.Padding(0, 0, 0, 4);
+            this.tlpRegistrationFields.Controls.Add(this.lblRegTitle, 0, 0);
+            this.tlpRegistrationFields.SetColumnSpan(this.lblRegTitle, 4);
+            this.txtVisitorName.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.txtVisitorName.Margin = new System.Windows.Forms.Padding(0, 0, 8, 0);
+            this.txtContact.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.txtContact.Margin = new System.Windows.Forms.Padding(0, 0, 8, 0);
+            this.dtpVisitDate.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dtpVisitDate.Margin = new System.Windows.Forms.Padding(0, 0, 8, 0);
+            this.numGuests.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.numGuests.Margin = new System.Windows.Forms.Padding(0);
+            this.tlpRegistrationFields.Controls.Add(this.txtVisitorName, 0, 1);
+            this.tlpRegistrationFields.Controls.Add(this.txtContact, 1, 1);
+            this.tlpRegistrationFields.Controls.Add(this.dtpVisitDate, 2, 1);
+            this.tlpRegistrationFields.Controls.Add(this.numGuests, 3, 1);
+            this.pnlRegistration.Controls.Add(this.tlpRegistrationFields);
+            // 
+            // tlpDashboard
+            // 
+            this.tlpDashboard.ColumnCount = 1;
+            this.tlpDashboard.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            this.tlpDashboard.RowCount = 4;
+            this.tlpDashboard.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 42F));
+            this.tlpDashboard.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 92F));
+            this.tlpDashboard.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 36F));
+            this.tlpDashboard.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            this.tlpDashboard.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.tlpDashboard.Padding = new System.Windows.Forms.Padding(12);
+            this.tlpDashboard.Name = "tlpDashboard";
+            this.lblCatalog.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.lblCatalog.AutoSize = false;
+            this.lblCatalog.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.lblCatalog.Margin = new System.Windows.Forms.Padding(0);
+            this.tlpDashboard.Controls.Add(this.tlpSearch, 0, 0);
+            this.tlpDashboard.Controls.Add(this.pnlRegistration, 0, 1);
+            this.tlpDashboard.Controls.Add(this.lblCatalog, 0, 2);
+            this.tlpDashboard.Controls.Add(this.flpCatalog, 0, 3);
+            // 
             // DashboardForm
             // 
             resources.ApplyResources(this, "$this");
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(245)))), ((int)(((byte)(235)))));
-            this.Controls.Add(this.flpCatalog);
-            this.Controls.Add(this.btnRegistered);
-            this.Controls.Add(this.lblCatalog);
-            this.Controls.Add(this.pnlRegistration);
-            this.Controls.Add(this.btnSearch);
-            this.Controls.Add(this.txtSearch);
+            this.Controls.Add(this.tlpDashboard);
             this.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(62)))), ((int)(((byte)(44)))), ((int)(((byte)(28)))));
             this.Name = "DashboardForm";
+            this.tlpSearch.ResumeLayout(false);
+            this.tlpSearch.PerformLayout();
+            this.tlpRegistrationFields.ResumeLayout(false);
+            this.tlpRegistrationFields.PerformLayout();
+            this.tlpDashboard.ResumeLayout(false);
             this.pnlRegistration.ResumeLayout(false);
-            this.pnlRegistration.PerformLayout();
+            this.flpCatalog.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.numGuests)).EndInit();
             this.flpCatalog.ResumeLayout(false);
             this.ResumeLayout(false);
@@ -322,6 +403,9 @@
 
         #endregion
 
+        private System.Windows.Forms.TableLayoutPanel tlpDashboard;
+        private System.Windows.Forms.TableLayoutPanel tlpSearch;
+        private System.Windows.Forms.TableLayoutPanel tlpRegistrationFields;
         private System.Windows.Forms.TextBox txtSearch;
         private System.Windows.Forms.Button btnSearch;
         private System.Windows.Forms.Button btnRegistered;

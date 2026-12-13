@@ -26,6 +26,7 @@ namespace MainForm
                 if (dgvRegistrations.Columns.Contains("Id"))
                 {
                     dgvRegistrations.Columns["Id"].HeaderText = "ID";
+                    dgvRegistrations.Columns["DestinationId"].Visible = false;
                     dgvRegistrations.Columns["VisitorName"].HeaderText = "Visitor";
                     dgvRegistrations.Columns["ContactNumber"].HeaderText = "Contact number";
                     dgvRegistrations.Columns["Destination"].HeaderText = "Destination";
@@ -61,6 +62,97 @@ namespace MainForm
         private void btnRefresh_Click(object sender, EventArgs e)
         {
             RefreshRegistrations();
+        }
+
+        private void btnEdit_Click(object sender, EventArgs e)
+        {
+            if (dgvRegistrations.SelectedRows.Count == 0)
+            {
+                MessageBox.Show(this, "Select a registration to update.", "No registration selected",
+                    MessageBoxButtons.OK, MessageBoxIcon.Information);
+                return;
+            }
+
+            DataGridViewRow row = dgvRegistrations.SelectedRows[0];
+            try
+            {
+                DataTable destinations = SqlDatabase.GetAllDestinations();
+                using (var editor = new RegistrationEditorForm(destinations,
+                    Convert.ToInt32(row.Cells["DestinationId"].Value),
+                    Convert.ToString(row.Cells["VisitorName"].Value),
+                    Convert.ToString(row.Cells["ContactNumber"].Value),
+                    Convert.ToDateTime(row.Cells["VisitDate"].Value),
+                    Convert.ToInt32(row.Cells["Guests"].Value),
+                    Convert.ToString(row.Cells["Status"].Value)))
+                {
+                    if (editor.ShowDialog(this) != DialogResult.OK)
+                    {
+                        return;
+                    }
+
+                    SqlDatabase.UpdateVisitorRegistration(Convert.ToInt32(row.Cells["Id"].Value),
+                        editor.DestinationId, editor.VisitorName, editor.ContactNumber,
+                        editor.VisitDate, editor.Guests, editor.Status);
+                    RefreshRegistrations();
+                }
+            }
+            catch (SqlException ex)
+            {
+                ShowDatabaseError(ex);
+            }
+            catch (ConfigurationErrorsException ex)
+            {
+                ShowDatabaseError(ex);
+            }
+            catch (FileNotFoundException ex)
+            {
+                ShowDatabaseError(ex);
+            }
+            catch (InvalidOperationException ex)
+            {
+                ShowDatabaseError(ex);
+            }
+        }
+
+        private void btnDelete_Click(object sender, EventArgs e)
+        {
+            if (dgvRegistrations.SelectedRows.Count == 0)
+            {
+                MessageBox.Show(this, "Select a registration to delete.", "No registration selected",
+                    MessageBoxButtons.OK, MessageBoxIcon.Information);
+                return;
+            }
+
+            DataGridViewRow row = dgvRegistrations.SelectedRows[0];
+            string visitor = Convert.ToString(row.Cells["VisitorName"].Value);
+            string destination = Convert.ToString(row.Cells["Destination"].Value);
+            if (MessageBox.Show(this, "Delete " + visitor + "'s registration for " + destination + "?",
+                "Confirm deletion", MessageBoxButtons.YesNo, MessageBoxIcon.Warning) != DialogResult.Yes)
+            {
+                return;
+            }
+
+            try
+            {
+                SqlDatabase.DeleteVisitorRegistration(Convert.ToInt32(row.Cells["Id"].Value));
+                RefreshRegistrations();
+            }
+            catch (SqlException ex)
+            {
+                ShowDatabaseError(ex);
+            }
+            catch (ConfigurationErrorsException ex)
+            {
+                ShowDatabaseError(ex);
+            }
+            catch (FileNotFoundException ex)
+            {
+                ShowDatabaseError(ex);
+            }
+            catch (InvalidOperationException ex)
+            {
+                ShowDatabaseError(ex);
+            }
         }
 
         private void ShowDatabaseError(Exception exception)

@@ -30,6 +30,7 @@ namespace MainForm
             }
 
             flpCatalog.Controls.Clear();
+            flpCatalog.SizeChanged += flpCatalog_SizeChanged;
             txtSearch.TextChanged += txtSearch_TextChanged;
             btnSearch.Click += btnSearch_Click;
             LoadCatalog();
@@ -89,23 +90,17 @@ namespace MainForm
                     Margin = new Padding(8)
                 };
 
-                string imageFileName = Convert.ToString(row["ImageFileName"]);
-                if (!string.IsNullOrWhiteSpace(imageFileName))
+                string imagePath = ResolveDestinationPhoto(row);
+                if (!string.IsNullOrWhiteSpace(imagePath) && File.Exists(imagePath))
                 {
-                    string imagePath = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Images", imageFileName);
-                    if (File.Exists(imagePath))
+                    using (Image image = Image.FromFile(imagePath))
                     {
-                        using (Image image = Image.FromFile(imagePath))
-                        {
-                            card.Photo = new Bitmap(image);
-                        }
+                        card.Photo = new Bitmap(image);
                     }
-                    else
-                    {
-                        card.Dispose();
-                        ShowMissingImage(imagePath);
-                        return;
-                    }
+                }
+                else if (!string.IsNullOrWhiteSpace(imagePath))
+                {
+                    ShowMissingImage(imagePath);
                 }
 
                 int destinationId = Convert.ToInt32(row["Id"]);
@@ -115,6 +110,38 @@ namespace MainForm
                     description, destinationName, MessageBoxButtons.OK, MessageBoxIcon.Information);
                 card.RegisterClicked += (sender, args) => RegisterVisitor(destinationId, destinationName);
                 flpCatalog.Controls.Add(card);
+            }
+
+            ResizeCatalogCards();
+        }
+
+        private void flpCatalog_SizeChanged(object sender, EventArgs e)
+        {
+            ResizeCatalogCards();
+        }
+
+        private void ResizeCatalogCards()
+        {
+            if (flpCatalog.Controls.Count == 0)
+            {
+                return;
+            }
+
+            DestinationCard firstCard = flpCatalog.Controls[0] as DestinationCard;
+            if (firstCard == null)
+            {
+                return;
+            }
+
+            int availableWidth = flpCatalog.ClientSize.Width;
+            int cardMargin = firstCard.Margin.Horizontal;
+            int minimumCardWidth = firstCard.MinimumSize.Width;
+            int columns = Math.Max(1, availableWidth / (minimumCardWidth + cardMargin));
+            int cardWidth = Math.Max(minimumCardWidth, (availableWidth - columns * cardMargin) / columns);
+
+            foreach (DestinationCard card in flpCatalog.Controls.OfType<DestinationCard>())
+            {
+                card.Width = cardWidth;
             }
         }
 
@@ -127,6 +154,31 @@ namespace MainForm
         {
             MessageBox.Show("Could not load destinations from SQL Server. Check the SqlServer connection string and ensure the setup script and SQL Server are available.\r\n\r\n" +
                 exception.Message, "Destination catalogue", MessageBoxButtons.OK, MessageBoxIcon.Error);
+        }
+
+        private static string ResolveDestinationPhoto(DataRow row)
+        {
+            string imageDirectory = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Images");
+            string imageFileName = Convert.ToString(row["ImageFileName"]);
+            if (!string.IsNullOrWhiteSpace(imageFileName))
+            {
+                return Path.Combine(imageDirectory, imageFileName);
+            }
+
+            if (!Directory.Exists(imageDirectory))
+            {
+                return null;
+            }
+
+            string destinationName = Convert.ToString(row["Name"]);
+            string matchingImage = Directory.GetFiles(imageDirectory)
+                .FirstOrDefault(path =>
+                {
+                    string fileName = Path.GetFileNameWithoutExtension(path);
+                    return string.Equals(fileName, destinationName, StringComparison.OrdinalIgnoreCase) ||
+                        fileName.StartsWith(destinationName + " (", StringComparison.OrdinalIgnoreCase);
+                });
+            return matchingImage;
         }
 
         private void ShowMissingImage(string imagePath)

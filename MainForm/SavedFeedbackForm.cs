@@ -59,6 +59,91 @@ namespace MainForm
             RefreshFeedback();
         }
 
+        private void btnEdit_Click(object sender, EventArgs e)
+        {
+            if (dgvFeedback.SelectedRows.Count == 0)
+            {
+                MessageBox.Show(this, "Select a feedback row to edit.", "No feedback selected",
+                    MessageBoxButtons.OK, MessageBoxIcon.Information);
+                return;
+            }
+
+            DataGridViewRow row = dgvFeedback.SelectedRows[0];
+            using (var editor = new FeedbackEditorForm(
+                Convert.ToString(row.Cells["Destination"].Value),
+                Convert.ToInt32(row.Cells["Rating"].Value),
+                Convert.ToString(row.Cells["Tags"].Value),
+                Convert.ToString(row.Cells["Comment"].Value)))
+            {
+                if (editor.ShowDialog(this) != DialogResult.OK)
+                {
+                    return;
+                }
+
+                try
+                {
+                    new MongoFeedbackRepository().Update(Convert.ToString(row.Cells["Id"].Value),
+                        editor.Destination, editor.Rating, editor.Tags, editor.Comment);
+                    RefreshFeedback();
+                }
+                catch (MongoException ex)
+                {
+                    ShowMongoError(ex);
+                }
+                catch (ConfigurationErrorsException ex)
+                {
+                    ShowMongoError(ex);
+                }
+                catch (ArgumentException ex)
+                {
+                    ShowMongoError(ex);
+                }
+                catch (InvalidOperationException ex)
+                {
+                    ShowMongoError(ex);
+                }
+            }
+        }
+
+        private void btnDelete_Click(object sender, EventArgs e)
+        {
+            if (dgvFeedback.SelectedRows.Count == 0)
+            {
+                MessageBox.Show(this, "Select a feedback row to delete.", "No feedback selected",
+                    MessageBoxButtons.OK, MessageBoxIcon.Information);
+                return;
+            }
+
+            DataGridViewRow row = dgvFeedback.SelectedRows[0];
+            if (MessageBox.Show(this, "Delete the selected feedback for " + Convert.ToString(row.Cells["Destination"].Value) + "?",
+                "Confirm deletion", MessageBoxButtons.YesNo, MessageBoxIcon.Warning) != DialogResult.Yes)
+            {
+                return;
+            }
+
+            try
+            {
+                new MongoFeedbackRepository().Delete(Convert.ToString(row.Cells["Id"].Value));
+                RefreshFeedback();
+            }
+            catch (MongoException ex)
+            {
+                ShowMongoError(ex);
+            }
+            catch (ConfigurationErrorsException ex)
+            {
+                ShowMongoError(ex);
+            }
+            catch (ArgumentException ex)
+            {
+                ShowMongoError(ex);
+            }
+            catch (InvalidOperationException ex)
+            {
+                ShowMongoError(ex);
+            }
+        }
+
         private void ShowMongoError(Exception exception)
         {
             MessageBox.Show(this,

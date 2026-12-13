@@ -51,6 +51,23 @@ WHERE NOT EXISTS
 	FROM dbo.Destinations AS existing
 	WHERE existing.Name = seed.Name
 );
+
+UPDATE existing
+SET ImageFileName = seed.ImageFileName
+FROM dbo.Destinations AS existing
+INNER JOIN (VALUES
+	(N'Barasoain Church', N'Barasoain Church (Malolos, Bulacan).jpg'),
+	(N'Bonifacio Shrine', N'Bonifacio Shrine (Manila).jpg'),
+	(N'Fort San Pedro', N'Fort San Pedro (Cebu City).jpg'),
+	(N'Fort Santiago', N'Fort Santiago.jpg'),
+	(N'Leyte Landing Memorial', N'Leyte Landing Memorial (Palo, Leyte).jpg'),
+	(N'Mt. Samat Shrine', N'Mt. Samat Shrine (Bataan).jpg'),
+	(N'Paoay Church', N'Paoay Church (Ilocos Norte).jpg'),
+	(N'Rizal Park', N'Rizal Park.png'),
+	(N'San Agustin Church', N'San Agustin Church.jpg'),
+	(N'Vigan Historic City', N'Vigan Historic City.jpg')
+) AS seed (Name, ImageFileName) ON seed.Name = existing.Name
+WHERE NULLIF(existing.ImageFileName, N'') IS NULL;
 GO
 
 IF OBJECT_ID(N'dbo.VisitorRegistrations', N'U') IS NULL

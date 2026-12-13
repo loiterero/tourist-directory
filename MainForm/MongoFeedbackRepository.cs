@@ -39,6 +39,41 @@ namespace MainForm
             _feedback.InsertOne(document);
         }
 
+        public void Update(string id, string destination, int rating, string[] tags, string comment)
+        {
+            ObjectId objectId;
+            if (!ObjectId.TryParse(id, out objectId))
+            {
+                throw new ArgumentException("The selected feedback ID is invalid.", "id");
+            }
+
+            var update = Builders<BsonDocument>.Update
+                .Set("destination", destination)
+                .Set("rating", rating)
+                .Set("tags", new BsonArray(tags))
+                .Set("comment", comment ?? string.Empty);
+            UpdateResult result = _feedback.UpdateOne(Builders<BsonDocument>.Filter.Eq("_id", objectId), update);
+            if (result.MatchedCount == 0)
+            {
+                throw new InvalidOperationException("The selected feedback no longer exists.");
+            }
+        }
+
+        public void Delete(string id)
+        {
+            ObjectId objectId;
+            if (!ObjectId.TryParse(id, out objectId))
+            {
+                throw new ArgumentException("The selected feedback ID is invalid.", "id");
+            }
+
+            DeleteResult result = _feedback.DeleteOne(Builders<BsonDocument>.Filter.Eq("_id", objectId));
+            if (result.DeletedCount == 0)
+            {
+                throw new InvalidOperationException("The selected feedback no longer exists.");
+            }
+        }
+
         public DataTable GetAll(out double averageRating, out int count)
         {
             var documents = _feedback.Find(new BsonDocument())

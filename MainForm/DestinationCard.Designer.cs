@@ -42,13 +42,19 @@
             this.picPhoto.Location = new System.Drawing.Point(10, 10);
             this.picPhoto.Name = "picPhoto";
             this.picPhoto.Size = new System.Drawing.Size(205, 80);
-            this.picPhoto.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.picPhoto.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.picPhoto.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.picPhoto.TabIndex = 0;
             this.picPhoto.TabStop = false;
             // 
             // lblName
             // 
-            this.lblName.AutoSize = true;
+            this.lblName.AutoSize = false;
+            this.lblName.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.lblName.AutoEllipsis = true;
+            this.lblName.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.lblName.Font = new System.Drawing.Font("Cambria", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblName.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(62)))), ((int)(((byte)(44)))), ((int)(((byte)(28)))));
             this.lblName.Location = new System.Drawing.Point(10, 98);
@@ -59,7 +65,11 @@
             // 
             // lblInfo
             // 
-            this.lblInfo.AutoSize = true;
+            this.lblInfo.AutoSize = false;
+            this.lblInfo.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.lblInfo.AutoEllipsis = true;
+            this.lblInfo.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.lblInfo.Font = new System.Drawing.Font("Cambria", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblInfo.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(107)))), ((int)(((byte)(90)))), ((int)(((byte)(72)))));
             this.lblInfo.Location = new System.Drawing.Point(10, 120);
@@ -76,6 +86,7 @@
             this.btnView.Font = new System.Drawing.Font("Cambria", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnView.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(139)))), ((int)(((byte)(94)))), ((int)(((byte)(60)))));
             this.btnView.Location = new System.Drawing.Point(10, 142);
+            this.btnView.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left;
             this.btnView.Name = "btnView";
             this.btnView.Size = new System.Drawing.Size(93, 26);
             this.btnView.TabIndex = 3;
@@ -91,6 +102,7 @@
             this.btnRegister.Font = new System.Drawing.Font("Cambria", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnRegister.ForeColor = System.Drawing.Color.White;
             this.btnRegister.Location = new System.Drawing.Point(122, 142);
+            this.btnRegister.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
             this.btnRegister.Name = "btnRegister";
             this.btnRegister.Size = new System.Drawing.Size(93, 26);
             this.btnRegister.TabIndex = 4;
@@ -109,6 +121,7 @@
             this.Controls.Add(this.picPhoto);
             this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "DestinationCard";
+            this.MinimumSize = new System.Drawing.Size(215, 175);
             this.Size = new System.Drawing.Size(226, 175);
             ((System.ComponentModel.ISupportInitialize)(this.picPhoto)).EndInit();
             this.ResumeLayout(false);

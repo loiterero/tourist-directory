@@ -36,35 +36,37 @@ namespace MainForm
             var destinationLabel = new Label
             {
                 Text = "Destination",
-                AutoSize = true,
-                Location = new Point(275, 17),
+                Dock = DockStyle.Fill,
+                TextAlign = ContentAlignment.MiddleLeft,
+                Margin = Padding.Empty,
                 Font = new Font("Cambria", 10.2F, FontStyle.Bold)
             };
             _destinationPicker.DropDownStyle = ComboBoxStyle.DropDownList;
-            _destinationPicker.Location = new Point(276, 43);
-            _destinationPicker.Size = new Size(190, 28);
+            _destinationPicker.Dock = DockStyle.Fill;
+            _destinationPicker.Margin = Padding.Empty;
             _destinationPicker.SelectedIndexChanged += destinationPicker_SelectedIndexChanged;
 
             var ratingLabel = new Label
             {
                 Text = "Rating",
-                AutoSize = true,
-                Location = new Point(475, 17),
+                Dock = DockStyle.Fill,
+                TextAlign = ContentAlignment.MiddleLeft,
+                Margin = Padding.Empty,
                 Font = new Font("Cambria", 10.2F, FontStyle.Bold)
             };
             _ratingPicker.DropDownStyle = ComboBoxStyle.DropDownList;
-            _ratingPicker.Location = new Point(476, 43);
-            _ratingPicker.Size = new Size(95, 28);
+            _ratingPicker.Dock = DockStyle.Fill;
+            _ratingPicker.Margin = Padding.Empty;
             for (int rating = 1; rating <= 5; rating++)
             {
                 _ratingPicker.Items.Add(rating + " star" + (rating == 1 ? string.Empty : "s"));
             }
             _ratingPicker.SelectedIndex = 4;
 
-            panel2.Controls.Add(destinationLabel);
-            panel2.Controls.Add(_destinationPicker);
-            panel2.Controls.Add(ratingLabel);
-            panel2.Controls.Add(_ratingPicker);
+            tlpPickers.Controls.Add(destinationLabel, 0, 0);
+            tlpPickers.Controls.Add(ratingLabel, 1, 0);
+            tlpPickers.Controls.Add(_destinationPicker, 0, 1);
+            tlpPickers.Controls.Add(_ratingPicker, 1, 1);
         }
 
         private void FeedbackForm_Load(object sender, EventArgs e)

@@ -136,7 +136,7 @@ WHERE EXISTS (SELECT 1 FROM dbo.Destinations WHERE Id = @DestinationId);";
         public static DataTable GetVisitorRegistrations()
         {
             const string sql = @"
-SELECT registrations.Id, registrations.VisitorName, registrations.ContactNumber,
+SELECT registrations.Id, registrations.DestinationId, registrations.VisitorName, registrations.ContactNumber,
        destinations.Name AS Destination, registrations.VisitDate, registrations.Guests,
        registrations.Status, registrations.RegisteredAt
 FROM dbo.VisitorRegistrations AS registrations
@@ -152,6 +152,45 @@ ORDER BY registrations.RegisteredAt DESC, registrations.Id DESC;";
             }
 
             return results;
+        }
+
+        public static void UpdateVisitorRegistration(int id, int destinationId, string visitorName, string contactNumber,
+            DateTime visitDate, int guests, string status)
+        {
+            const string sql = @"
+UPDATE dbo.VisitorRegistrations
+SET DestinationId = @DestinationId, VisitorName = @VisitorName, ContactNumber = @ContactNumber,
+    VisitDate = @VisitDate, Guests = @Guests, Status = @Status
+WHERE Id = @Id;";
+
+            using (SqlConnection connection = OpenTouristDirectoryConnection())
+            using (var command = new SqlCommand(sql, connection))
+            {
+                command.Parameters.Add("@Id", SqlDbType.Int).Value = id;
+                command.Parameters.Add("@DestinationId", SqlDbType.Int).Value = destinationId;
+                command.Parameters.Add("@VisitorName", SqlDbType.NVarChar, 150).Value = visitorName.Trim();
+                command.Parameters.Add("@ContactNumber", SqlDbType.NVarChar, 50).Value = contactNumber.Trim();
+                command.Parameters.Add("@VisitDate", SqlDbType.Date).Value = visitDate.Date;
+                command.Parameters.Add("@Guests", SqlDbType.Int).Value = guests;
+                command.Parameters.Add("@Status", SqlDbType.NVarChar, 30).Value = status.Trim();
+                if (command.ExecuteNonQuery() == 0)
+                {
+                    throw new InvalidOperationException("The selected registration no longer exists.");
+                }
+            }
+        }
+
+        public static void DeleteVisitorRegistration(int id)
+        {
+            using (SqlConnection connection = OpenTouristDirectoryConnection())
+            using (var command = new SqlCommand("DELETE FROM dbo.VisitorRegistrations WHERE Id = @Id;", connection))
+            {
+                command.Parameters.Add("@Id", SqlDbType.Int).Value = id;
+                if (command.ExecuteNonQuery() == 0)
+                {
+                    throw new InvalidOperationException("The selected registration no longer exists.");
+                }
+            }
         }
 
         public static void AddDestination(string name, string location, string category, string description)
