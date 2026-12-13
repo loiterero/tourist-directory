@@ -35,6 +35,10 @@ namespace MainForm
             flpCatalog.SizeChanged += flpCatalog_SizeChanged;
             foreach (DestinationCard card in flpCatalog.Controls.OfType<DestinationCard>())
             {
+                card.Visible = false;
+                card.DestinationName = string.Empty;
+                card.Info = string.Empty;
+                card.Photo = null;
                 card.ViewClicked += DestinationCard_ViewClicked;
                 card.RegisterClicked += DestinationCard_RegisterClicked;
             }
@@ -211,7 +215,10 @@ namespace MainForm
         private void DisplayCatalog()
         {
             string search = txtSearch.Text == SearchPlaceholder ? string.Empty : txtSearch.Text.Trim();
-            IEnumerable<DataRow> rows = _catalog.AsEnumerable();
+            IEnumerable<DataRow> rows = _catalog.AsEnumerable()
+                .Where(row => !string.IsNullOrWhiteSpace(Convert.ToString(row["Name"])) &&
+                    !string.IsNullOrWhiteSpace(Convert.ToString(row["Location"])) &&
+                    !string.IsNullOrWhiteSpace(Convert.ToString(row["Category"])));
             if (!string.IsNullOrWhiteSpace(search))
             {
                 rows = rows.Where(row =>
@@ -221,9 +228,7 @@ namespace MainForm
                     Contains(row, "Description", search));
             }
 
-            DestinationCard[] cards = flpCatalog.Controls.OfType<DestinationCard>()
-                .OrderBy(card => card.TabIndex)
-                .ToArray();
+            DestinationCard[] cards = flpCatalog.Controls.OfType<DestinationCard>().ToArray();
             DataRow[] matchingRows = rows
                 .OrderByDescending(row => row.Field<int>("Id"))
                 .ToArray();
@@ -232,6 +237,9 @@ namespace MainForm
             {
                 card.Visible = false;
                 card.Tag = null;
+                card.DestinationName = string.Empty;
+                card.Info = string.Empty;
+                card.Photo = null;
             }
 
             int visibleCount = Math.Min(cards.Length, matchingRows.Length);
@@ -260,8 +268,10 @@ namespace MainForm
             }
 
             lblCatalog.Text = matchingRows.Length > cards.Length
-                ? "Showing " + cards.Length + " of " + matchingRows.Length + " destinations. Add cards in the Dashboard Designer to show more."
-                : "Destination catalogue";
+                ? "Showing " + cards.Length + " of " + matchingRows.Length + " destinations. Add empty DestinationCard controls in the Dashboard Designer to show more."
+                : matchingRows.Length == 0
+                    ? "No destinations yet. Add one in the Destinations screen."
+                    : "Destination catalogue";
             ResizeCatalogCards();
         }
 

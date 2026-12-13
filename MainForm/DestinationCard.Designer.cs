@@ -85,7 +85,7 @@
             this.lblName.Name = "lblName";
             this.lblName.Size = new System.Drawing.Size(351, 37);
             this.lblName.TabIndex = 1;
-            this.lblName.Text = "Destination";
+            this.lblName.Text = "";
             this.lblName.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // lblInfo
@@ -99,7 +99,7 @@
             this.lblInfo.Name = "lblInfo";
             this.lblInfo.Size = new System.Drawing.Size(351, 32);
             this.lblInfo.TabIndex = 2;
-            this.lblInfo.Text = "Location - Category";
+            this.lblInfo.Text = "";
             this.lblInfo.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // tlpActions

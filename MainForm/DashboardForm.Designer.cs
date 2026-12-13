@@ -61,6 +61,16 @@
             this.destinationCard8 = new MainForm.DestinationCard();
             this.destinationCard9 = new MainForm.DestinationCard();
             this.destinationCard10 = new MainForm.DestinationCard();
+            this.destinationCard11 = new MainForm.DestinationCard();
+            this.destinationCard12 = new MainForm.DestinationCard();
+            this.destinationCard13 = new MainForm.DestinationCard();
+            this.destinationCard14 = new MainForm.DestinationCard();
+            this.destinationCard15 = new MainForm.DestinationCard();
+            this.destinationCard16 = new MainForm.DestinationCard();
+            this.destinationCard17 = new MainForm.DestinationCard();
+            this.destinationCard18 = new MainForm.DestinationCard();
+            this.destinationCard19 = new MainForm.DestinationCard();
+            this.destinationCard20 = new MainForm.DestinationCard();
             this.tlpDashboard.SuspendLayout();
             this.tlpSearch.SuspendLayout();
             this.pnlRegistration.SuspendLayout();
@@ -266,14 +276,24 @@
             this.flpCatalog.Controls.Add(this.destinationCard8);
             this.flpCatalog.Controls.Add(this.destinationCard9);
             this.flpCatalog.Controls.Add(this.destinationCard10);
+            this.flpCatalog.Controls.Add(this.destinationCard11);
+            this.flpCatalog.Controls.Add(this.destinationCard12);
+            this.flpCatalog.Controls.Add(this.destinationCard13);
+            this.flpCatalog.Controls.Add(this.destinationCard14);
+            this.flpCatalog.Controls.Add(this.destinationCard15);
+            this.flpCatalog.Controls.Add(this.destinationCard16);
+            this.flpCatalog.Controls.Add(this.destinationCard17);
+            this.flpCatalog.Controls.Add(this.destinationCard18);
+            this.flpCatalog.Controls.Add(this.destinationCard19);
+            this.flpCatalog.Controls.Add(this.destinationCard20);
             this.flpCatalog.Name = "flpCatalog";
             // 
             // destinationCard1
             // 
             resources.ApplyResources(this.destinationCard1, "destinationCard1");
             this.destinationCard1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(245)))), ((int)(((byte)(235)))));
-            this.destinationCard1.DestinationName = "Barasoain Church";
-            this.destinationCard1.Info = "Malolos, Bulacan - Church and heritage";
+            this.destinationCard1.DestinationName = "Destination";
+            this.destinationCard1.Info = "Location - Category";
             this.destinationCard1.Name = "destinationCard1";
             this.destinationCard1.Photo = ((System.Drawing.Image)(resources.GetObject("destinationCard1.Photo")));
             this.destinationCard1.Load += new System.EventHandler(this.destinationCard1_Load);
@@ -282,8 +302,8 @@
             // 
             resources.ApplyResources(this.destinationCard2, "destinationCard2");
             this.destinationCard2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(245)))), ((int)(((byte)(235)))));
-            this.destinationCard2.DestinationName = "Bonifacio Shrine";
-            this.destinationCard2.Info = "Manila - Monument and memorial";
+            this.destinationCard2.DestinationName = "Destination";
+            this.destinationCard2.Info = "Location - Category";
             this.destinationCard2.Name = "destinationCard2";
             this.destinationCard2.Photo = ((System.Drawing.Image)(resources.GetObject("destinationCard2.Photo")));
             // 
@@ -291,8 +311,8 @@
             // 
             resources.ApplyResources(this.destinationCard3, "destinationCard3");
             this.destinationCard3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(245)))), ((int)(((byte)(235)))));
-            this.destinationCard3.DestinationName = "Fort San Pedro";
-            this.destinationCard3.Info = "Cebu City - Historic fort";
+            this.destinationCard3.DestinationName = "Destination";
+            this.destinationCard3.Info = "Location - Category";
             this.destinationCard3.Name = "destinationCard3";
             this.destinationCard3.Photo = ((System.Drawing.Image)(resources.GetObject("destinationCard3.Photo")));
             // 
@@ -300,8 +320,8 @@
             // 
             resources.ApplyResources(this.destinationCard4, "destinationCard4");
             this.destinationCard4.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(245)))), ((int)(((byte)(235)))));
-            this.destinationCard4.DestinationName = "Fort Santiago";
-            this.destinationCard4.Info = "Intramuros, Manila - Historic fort";
+            this.destinationCard4.DestinationName = "Destination";
+            this.destinationCard4.Info = "Location - Category";
             this.destinationCard4.Name = "destinationCard4";
             this.destinationCard4.Photo = ((System.Drawing.Image)(resources.GetObject("destinationCard4.Photo")));
             // 
@@ -309,8 +329,8 @@
             // 
             resources.ApplyResources(this.destinationCard5, "destinationCard5");
             this.destinationCard5.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(245)))), ((int)(((byte)(235)))));
-            this.destinationCard5.DestinationName = "Leyte Landing Memorial";
-            this.destinationCard5.Info = "Palo, Leyte - War memorial";
+            this.destinationCard5.DestinationName = "Destination";
+            this.destinationCard5.Info = "Location - Category";
             this.destinationCard5.Name = "destinationCard5";
             this.destinationCard5.Photo = ((System.Drawing.Image)(resources.GetObject("destinationCard5.Photo")));
             // 
@@ -318,8 +338,8 @@
             // 
             resources.ApplyResources(this.destinationCard6, "destinationCard6");
             this.destinationCard6.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(245)))), ((int)(((byte)(235)))));
-            this.destinationCard6.DestinationName = "Mt. Samat Shrine";
-            this.destinationCard6.Info = "Pilar, Bataan - War memorial";
+            this.destinationCard6.DestinationName = "Destination";
+            this.destinationCard6.Info = "Location - Category";
             this.destinationCard6.Name = "destinationCard6";
             this.destinationCard6.Photo = ((System.Drawing.Image)(resources.GetObject("destinationCard6.Photo")));
             // 
@@ -327,8 +347,8 @@
             // 
             resources.ApplyResources(this.destinationCard7, "destinationCard7");
             this.destinationCard7.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(245)))), ((int)(((byte)(235)))));
-            this.destinationCard7.DestinationName = "Paoay Church";
-            this.destinationCard7.Info = "Paoay, Ilocos Norte - Church and heritage";
+            this.destinationCard7.DestinationName = "Destination";
+            this.destinationCard7.Info = "Location - Category";
             this.destinationCard7.Name = "destinationCard7";
             this.destinationCard7.Photo = ((System.Drawing.Image)(resources.GetObject("destinationCard7.Photo")));
             // 
@@ -336,8 +356,8 @@
             // 
             resources.ApplyResources(this.destinationCard8, "destinationCard8");
             this.destinationCard8.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(245)))), ((int)(((byte)(235)))));
-            this.destinationCard8.DestinationName = "Rizal Park";
-            this.destinationCard8.Info = "Manila - Park and landmark";
+            this.destinationCard8.DestinationName = "Destination";
+            this.destinationCard8.Info = "Location - Category";
             this.destinationCard8.Name = "destinationCard8";
             this.destinationCard8.Photo = ((System.Drawing.Image)(resources.GetObject("destinationCard8.Photo")));
             // 
@@ -345,8 +365,8 @@
             // 
             resources.ApplyResources(this.destinationCard9, "destinationCard9");
             this.destinationCard9.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(245)))), ((int)(((byte)(235)))));
-            this.destinationCard9.DestinationName = "San Agustin Church";
-            this.destinationCard9.Info = "Intramuros, Manila - Church and heritage";
+            this.destinationCard9.DestinationName = "Destination";
+            this.destinationCard9.Info = "Location - Category";
             this.destinationCard9.Name = "destinationCard9";
             this.destinationCard9.Photo = ((System.Drawing.Image)(resources.GetObject("destinationCard9.Photo")));
             // 
@@ -354,10 +374,100 @@
             // 
             resources.ApplyResources(this.destinationCard10, "destinationCard10");
             this.destinationCard10.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(245)))), ((int)(((byte)(235)))));
-            this.destinationCard10.DestinationName = "Vigan Historic City";
-            this.destinationCard10.Info = "Vigan City, Ilocos Sur - Historic city";
+            this.destinationCard10.DestinationName = "Destination";
+            this.destinationCard10.Info = "Location - Category";
             this.destinationCard10.Name = "destinationCard10";
             this.destinationCard10.Photo = ((System.Drawing.Image)(resources.GetObject("destinationCard10.Photo")));
+            // 
+            // destinationCard11
+            // 
+            resources.ApplyResources(this.destinationCard11, "destinationCard11");
+            this.destinationCard11.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(245)))), ((int)(((byte)(235)))));
+            this.destinationCard11.DestinationName = "Destination";
+            this.destinationCard11.Info = "Location - Category";
+            this.destinationCard11.Name = "destinationCard11";
+            this.destinationCard11.Photo = null;
+            // 
+            // destinationCard12
+            // 
+            resources.ApplyResources(this.destinationCard12, "destinationCard12");
+            this.destinationCard12.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(245)))), ((int)(((byte)(235)))));
+            this.destinationCard12.DestinationName = "Destination";
+            this.destinationCard12.Info = "Location - Category";
+            this.destinationCard12.Name = "destinationCard12";
+            this.destinationCard12.Photo = null;
+            // 
+            // destinationCard13
+            // 
+            resources.ApplyResources(this.destinationCard13, "destinationCard13");
+            this.destinationCard13.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(245)))), ((int)(((byte)(235)))));
+            this.destinationCard13.DestinationName = "Destination";
+            this.destinationCard13.Info = "Location - Category";
+            this.destinationCard13.Name = "destinationCard13";
+            this.destinationCard13.Photo = null;
+            // 
+            // destinationCard14
+            // 
+            resources.ApplyResources(this.destinationCard14, "destinationCard14");
+            this.destinationCard14.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(245)))), ((int)(((byte)(235)))));
+            this.destinationCard14.DestinationName = "Destination";
+            this.destinationCard14.Info = "Location - Category";
+            this.destinationCard14.Name = "destinationCard14";
+            this.destinationCard14.Photo = null;
+            // 
+            // destinationCard15
+            // 
+            resources.ApplyResources(this.destinationCard15, "destinationCard15");
+            this.destinationCard15.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(245)))), ((int)(((byte)(235)))));
+            this.destinationCard15.DestinationName = "Destination";
+            this.destinationCard15.Info = "Location - Category";
+            this.destinationCard15.Name = "destinationCard15";
+            this.destinationCard15.Photo = null;
+            // 
+            // destinationCard16
+            // 
+            resources.ApplyResources(this.destinationCard16, "destinationCard16");
+            this.destinationCard16.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(245)))), ((int)(((byte)(235)))));
+            this.destinationCard16.DestinationName = "Destination";
+            this.destinationCard16.Info = "Location - Category";
+            this.destinationCard16.Name = "destinationCard16";
+            this.destinationCard16.Photo = null;
+            // 
+            // destinationCard17
+            // 
+            resources.ApplyResources(this.destinationCard17, "destinationCard17");
+            this.destinationCard17.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(245)))), ((int)(((byte)(235)))));
+            this.destinationCard17.DestinationName = "Destination";
+            this.destinationCard17.Info = "Location - Category";
+            this.destinationCard17.Name = "destinationCard17";
+            this.destinationCard17.Photo = null;
+            // 
+            // destinationCard18
+            // 
+            resources.ApplyResources(this.destinationCard18, "destinationCard18");
+            this.destinationCard18.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(245)))), ((int)(((byte)(235)))));
+            this.destinationCard18.DestinationName = "Destination";
+            this.destinationCard18.Info = "Location - Category";
+            this.destinationCard18.Name = "destinationCard18";
+            this.destinationCard18.Photo = null;
+            // 
+            // destinationCard19
+            // 
+            resources.ApplyResources(this.destinationCard19, "destinationCard19");
+            this.destinationCard19.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(245)))), ((int)(((byte)(235)))));
+            this.destinationCard19.DestinationName = "Destination";
+            this.destinationCard19.Info = "Location - Category";
+            this.destinationCard19.Name = "destinationCard19";
+            this.destinationCard19.Photo = null;
+            // 
+            // destinationCard20
+            // 
+            resources.ApplyResources(this.destinationCard20, "destinationCard20");
+            this.destinationCard20.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(245)))), ((int)(((byte)(235)))));
+            this.destinationCard20.DestinationName = "Destination";
+            this.destinationCard20.Info = "Location - Category";
+            this.destinationCard20.Name = "destinationCard20";
+            this.destinationCard20.Photo = null;
             // 
             // DashboardForm
             // 
@@ -416,5 +526,15 @@
         private DestinationCard destinationCard8;
         private DestinationCard destinationCard9;
         private DestinationCard destinationCard10;
+        private DestinationCard destinationCard11;
+        private DestinationCard destinationCard12;
+        private DestinationCard destinationCard13;
+        private DestinationCard destinationCard14;
+        private DestinationCard destinationCard15;
+        private DestinationCard destinationCard16;
+        private DestinationCard destinationCard17;
+        private DestinationCard destinationCard18;
+        private DestinationCard destinationCard19;
+        private DestinationCard destinationCard20;
     }
 }

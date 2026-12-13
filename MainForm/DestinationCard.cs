@@ -32,6 +32,11 @@ namespace MainForm
             get { return picPhoto.Image; }
             set
             {
+                if (LicenseManager.UsageMode == LicenseUsageMode.Designtime)
+                {
+                    return;
+                }
+
                 Image oldImage = picPhoto.Image;
                 picPhoto.Image = value;
                 if (oldImage != null && !ReferenceEquals(oldImage, value))
