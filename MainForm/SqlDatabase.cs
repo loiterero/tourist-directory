@@ -81,12 +81,13 @@ namespace MainForm
         public static DataTable GetDestinations(string search, string category)
         {
             const string sql = @"
-SELECT Id, Name, Location, Category, Description, ImageFileName, CreatedAt
+SELECT ROW_NUMBER() OVER (ORDER BY Name, Location, Id) AS DisplayId,
+       Id, Name, Location, Category, Description, ImageFileName, CreatedAt
 FROM dbo.Destinations
 WHERE (@Search = N'' OR Name LIKE @Pattern OR Location LIKE @Pattern
        OR Category LIKE @Pattern OR ISNULL(Description, N'') LIKE @Pattern OR ISNULL(ImageFileName, N'') LIKE @Pattern)
   AND (@Category = N'' OR Category = @Category)
-ORDER BY Name, Location;";
+ORDER BY Name, Location, Id;";
 
             var results = new DataTable();
             using (SqlConnection connection = OpenTouristDirectoryConnection())

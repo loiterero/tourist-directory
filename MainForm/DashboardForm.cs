@@ -224,7 +224,9 @@ namespace MainForm
             DestinationCard[] cards = flpCatalog.Controls.OfType<DestinationCard>()
                 .OrderBy(card => card.TabIndex)
                 .ToArray();
-            DataRow[] matchingRows = rows.ToArray();
+            DataRow[] matchingRows = rows
+                .OrderByDescending(row => row.Field<int>("Id"))
+                .ToArray();
 
             foreach (DestinationCard card in cards)
             {

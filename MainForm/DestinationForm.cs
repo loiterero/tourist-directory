@@ -14,6 +14,8 @@ namespace MainForm
     {
         private bool _loading;
 
+        public event EventHandler DestinationsChanged;
+
         public DestinationForm()
         {
             InitializeComponent();
@@ -120,7 +122,9 @@ namespace MainForm
         {
             if (dataGridView1.Columns.Contains("Id"))
             {
-                dataGridView1.Columns["Id"].HeaderText = "ID";
+                dataGridView1.Columns["Id"].Visible = false;
+                dataGridView1.Columns["DisplayId"].HeaderText = "ID";
+                dataGridView1.Columns["DisplayId"].DisplayIndex = 0;
                 dataGridView1.Columns["Name"].HeaderText = "Destination";
                 dataGridView1.Columns["Location"].HeaderText = "Location";
                 dataGridView1.Columns["Category"].HeaderText = "Category";
@@ -145,6 +149,7 @@ namespace MainForm
                     string imageFileName = SavePhotoIfSelected(editor);
                     SqlDatabase.AddDestination(editor.DestinationName, editor.Location, editor.Category, editor.Description, imageFileName);
                     RefreshDestinations();
+                    DestinationsChanged?.Invoke(this, EventArgs.Empty);
                 }
                 catch (SqlException ex)
                 {
@@ -208,6 +213,7 @@ namespace MainForm
                     string imageFileName = SavePhotoIfSelected(editor);
                     SqlDatabase.UpdateDestination(id, editor.DestinationName, editor.Location, editor.Category, editor.Description, imageFileName);
                     RefreshDestinations();
+                    DestinationsChanged?.Invoke(this, EventArgs.Empty);
                 }
                 catch (SqlException ex)
                 {
@@ -267,6 +273,7 @@ namespace MainForm
             {
                 SqlDatabase.DeleteDestination(Convert.ToInt32(row.Cells["Id"].Value));
                 RefreshDestinations();
+                DestinationsChanged?.Invoke(this, EventArgs.Empty);
             }
             catch (SqlException ex)
             {

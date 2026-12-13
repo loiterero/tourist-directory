@@ -22,6 +22,7 @@ namespace MainForm
         {
             InitializeComponent();
             _dashboard.RegistrationsRequested += dashboard_RegistrationsRequested;
+            _destinations.DestinationsChanged += destinations_DestinationsChanged;
             _registrations.BackToDashboard += registrations_BackToDashboard;
             _feedback.SavedFeedbackRequested += feedback_SavedFeedbackRequested;
             _savedFeedback.BackToFeedback += savedFeedback_BackToFeedback;
@@ -54,7 +55,13 @@ namespace MainForm
         }
         private void btnDashboard_Click(object sender, EventArgs e)
         {
+            _dashboard.RefreshCatalog();
             ShowScreen(_dashboard, btnDashboard);
+        }
+
+        private void destinations_DestinationsChanged(object sender, EventArgs e)
+        {
+            _dashboard.RefreshCatalog();
         }
 
         private void btnDestinations_Click(object sender, EventArgs e)
