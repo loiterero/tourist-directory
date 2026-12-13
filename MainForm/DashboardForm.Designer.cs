@@ -152,6 +152,7 @@
             this.txtVisitorName.ForeColor = System.Drawing.Color.Gray;
             this.txtVisitorName.Name = "txtVisitorName";
             this.txtVisitorName.Enter += new System.EventHandler(this.txtVisitorName_Enter);
+            this.txtVisitorName.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txtVisitorName_KeyPress);
             this.txtVisitorName.Leave += new System.EventHandler(this.txtVisitorName_Leave);
             // 
             // txtContact
@@ -162,6 +163,7 @@
             this.txtContact.Name = "txtContact";
             this.txtContact.TextChanged += new System.EventHandler(this.txtContact_TextChanged);
             this.txtContact.Enter += new System.EventHandler(this.txtContact_Enter);
+            this.txtContact.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txtContact_KeyPress);
             this.txtContact.Leave += new System.EventHandler(this.txtContact_Leave);
             // 
             // dtpVisitDate

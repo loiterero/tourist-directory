@@ -27,8 +27,11 @@ namespace MainForm
 
                 if (dgvFeedback.Columns.Contains("Id"))
                 {
-                    dgvFeedback.Columns["Id"].HeaderText = "ID";
+                    dgvFeedback.Columns["Id"].Visible = false;
+                    dgvFeedback.Columns["DisplayId"].HeaderText = "ID";
                     dgvFeedback.Columns["Destination"].HeaderText = "Destination";
+                    dgvFeedback.Columns["VisitorName"].HeaderText = "Visitor";
+                    dgvFeedback.Columns["ContactNumber"].HeaderText = "Contact number";
                     dgvFeedback.Columns["Rating"].HeaderText = "Rating";
                     dgvFeedback.Columns["Tags"].HeaderText = "Highlights";
                     dgvFeedback.Columns["Comment"].HeaderText = "Comment";
@@ -71,6 +74,8 @@ namespace MainForm
             DataGridViewRow row = dgvFeedback.SelectedRows[0];
             using (var editor = new FeedbackEditorForm(
                 Convert.ToString(row.Cells["Destination"].Value),
+                Convert.ToString(row.Cells["VisitorName"].Value),
+                Convert.ToString(row.Cells["ContactNumber"].Value),
                 Convert.ToInt32(row.Cells["Rating"].Value),
                 Convert.ToString(row.Cells["Tags"].Value),
                 Convert.ToString(row.Cells["Comment"].Value)))
@@ -83,7 +88,8 @@ namespace MainForm
                 try
                 {
                     new MongoFeedbackRepository().Update(Convert.ToString(row.Cells["Id"].Value),
-                        editor.Destination, editor.Rating, editor.Tags, editor.Comment);
+                        editor.Destination, editor.VisitorName, editor.ContactNumber,
+                        editor.Rating, editor.Tags, editor.Comment);
                     RefreshFeedback();
                 }
                 catch (MongoException ex)

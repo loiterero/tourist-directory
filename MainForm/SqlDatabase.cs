@@ -193,20 +193,20 @@ WHERE Id = @Id;";
             }
         }
 
-        public static void AddDestination(string name, string location, string category, string description)
+        public static void AddDestination(string name, string location, string category, string description, string imageFileName)
         {
             ExecuteDestinationCommand(@"
-INSERT INTO dbo.Destinations (Name, Location, Category, Description)
-VALUES (@Name, @Location, @Category, @Description);", null, name, location, category, description);
+INSERT INTO dbo.Destinations (Name, Location, Category, Description, ImageFileName)
+VALUES (@Name, @Location, @Category, @Description, @ImageFileName);", null, name, location, category, description, imageFileName);
         }
 
-        public static void UpdateDestination(int id, string name, string location, string category, string description)
+        public static void UpdateDestination(int id, string name, string location, string category, string description, string imageFileName)
         {
             ExecuteDestinationCommand(@"
 UPDATE dbo.Destinations
 SET Name = @Name, Location = @Location, Category = @Category,
-    Description = @Description, UpdatedAt = SYSUTCDATETIME()
-WHERE Id = @Id;", id, name, location, category, description);
+    Description = @Description, ImageFileName = @ImageFileName, UpdatedAt = SYSUTCDATETIME()
+WHERE Id = @Id;", id, name, location, category, description, imageFileName);
         }
 
         public static void DeleteDestination(int id)
@@ -222,7 +222,7 @@ WHERE Id = @Id;", id, name, location, category, description);
             }
         }
 
-        private static void ExecuteDestinationCommand(string sql, int? id, string name, string location, string category, string description)
+        private static void ExecuteDestinationCommand(string sql, int? id, string name, string location, string category, string description, string imageFileName)
         {
             using (SqlConnection connection = OpenTouristDirectoryConnection())
             using (var command = new SqlCommand(sql, connection))
@@ -237,6 +237,8 @@ WHERE Id = @Id;", id, name, location, category, description);
                 command.Parameters.Add("@Category", SqlDbType.NVarChar, 80).Value = category;
                 command.Parameters.Add("@Description", SqlDbType.NVarChar, 1000).Value =
                     string.IsNullOrWhiteSpace(description) ? (object)DBNull.Value : description.Trim();
+                command.Parameters.Add("@ImageFileName", SqlDbType.NVarChar, 260).Value =
+                    string.IsNullOrWhiteSpace(imageFileName) ? (object)DBNull.Value : imageFileName.Trim();
 
                 if (command.ExecuteNonQuery() == 0 && id.HasValue)
                 {

@@ -449,10 +449,19 @@ namespace MainForm
                 return;
             }
 
-            if (visitorName.Length > 150 || contactNumber.Length > 50)
+            if (!VisitorInputValidation.IsLettersAndSpaces(visitorName))
             {
-                MessageBox.Show(this, "The visitor name must be 150 characters or less and the contact number 50 characters or less.",
-                    "Registration details too long", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show(this, "Use letters and spaces only for the visitor name.", "Invalid visitor name",
+                    MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                txtVisitorName.Focus();
+                return;
+            }
+
+            if (!VisitorInputValidation.IsElevenDigits(contactNumber))
+            {
+                MessageBox.Show(this, "Enter exactly 11 digits for the contact number.", "Invalid contact number",
+                    MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                txtContact.Focus();
                 return;
             }
 
@@ -489,6 +498,16 @@ namespace MainForm
             {
                 ShowCatalogError(ex);
             }
+        }
+
+        private void txtVisitorName_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            VisitorInputValidation.RestrictNameKeyPress(e);
+        }
+
+        private void txtContact_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            VisitorInputValidation.RestrictContactKeyPress(e);
         }
 
         private void txtSearch_Enter(object sender, EventArgs e)

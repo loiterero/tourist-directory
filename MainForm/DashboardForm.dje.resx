@@ -225,6 +225,9 @@
   <data name="txtVisitorName.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>0, 0, 8, 0</value>
   </data>
+  <data name="txtVisitorName.MaxLength" type="System.Int32, mscorlib">
+    <value>150</value>
+  </data>
   <data name="txtVisitorName.Size" type="System.Drawing.Size, System.Drawing">
     <value>378, 52</value>
   </data>
@@ -236,6 +239,9 @@
   </data>
   <data name="txtContact.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>0, 0, 8, 0</value>
+  </data>
+  <data name="txtContact.MaxLength" type="System.Int32, mscorlib">
+    <value>11</value>
   </data>
   <data name="txtContact.Size" type="System.Drawing.Size, System.Drawing">
     <value>310, 52</value>
@@ -381,14 +387,8 @@
   <data name="lblDetailsTrivia.Font" type="System.Drawing.Font, System.Drawing">
     <value>Cambria, 12pt</value>
   </data>
-  <data name="lblDetailsTrivia.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 482</value>
-  </data>
   <data name="lblDetailsTrivia.Size" type="System.Drawing.Size, System.Drawing">
     <value>216, 40</value>
-  </data>
-  <data name="lblDetailsTrivia.TabIndex" type="System.Int32, mscorlib">
-    <value>3</value>
   </data>
   <data name="lblDetailsTrivia.Text" xml:space="preserve">
     <value>Did you know?

@@ -5,6 +5,8 @@ using System.IO;
 using System.Linq;
 using System.Windows.Forms;
 using System.Configuration;
+using System.Drawing;
+using System.Runtime.InteropServices;
 
 namespace MainForm
 {
@@ -131,7 +133,7 @@ namespace MainForm
 
         private void button3_Click(object sender, EventArgs e)
         {
-            using (var editor = new DestinationEditorForm("Add destination", string.Empty, string.Empty, string.Empty, string.Empty))
+            using (var editor = new DestinationEditorForm("Add destination", string.Empty, string.Empty, string.Empty, string.Empty, null))
             {
                 if (editor.ShowDialog(this) != DialogResult.OK)
                 {
@@ -140,7 +142,8 @@ namespace MainForm
 
                 try
                 {
-                    SqlDatabase.AddDestination(editor.DestinationName, editor.Location, editor.Category, editor.Description);
+                    string imageFileName = SavePhotoIfSelected(editor);
+                    SqlDatabase.AddDestination(editor.DestinationName, editor.Location, editor.Category, editor.Description, imageFileName);
                     RefreshDestinations();
                 }
                 catch (SqlException ex)
@@ -152,6 +155,26 @@ namespace MainForm
                     ShowDatabaseError(ex);
                 }
                 catch (FileNotFoundException ex)
+                {
+                    ShowDatabaseError(ex);
+                }
+                catch (IOException ex)
+                {
+                    ShowDatabaseError(ex);
+                }
+                catch (UnauthorizedAccessException ex)
+                {
+                    ShowDatabaseError(ex);
+                }
+                catch (ArgumentException ex)
+                {
+                    ShowDatabaseError(ex);
+                }
+                catch (ExternalException ex)
+                {
+                    ShowDatabaseError(ex);
+                }
+                catch (OutOfMemoryException ex)
                 {
                     ShowDatabaseError(ex);
                 }
@@ -171,7 +194,8 @@ namespace MainForm
                 Convert.ToString(row.Cells["Name"].Value),
                 Convert.ToString(row.Cells["Location"].Value),
                 Convert.ToString(row.Cells["Category"].Value),
-                Convert.ToString(row.Cells["Description"].Value)))
+                Convert.ToString(row.Cells["Description"].Value),
+                Convert.ToString(row.Cells["ImageFileName"].Value)))
             {
                 if (editor.ShowDialog(this) != DialogResult.OK)
                 {
@@ -181,7 +205,8 @@ namespace MainForm
                 try
                 {
                     int id = Convert.ToInt32(row.Cells["Id"].Value);
-                    SqlDatabase.UpdateDestination(id, editor.DestinationName, editor.Location, editor.Category, editor.Description);
+                    string imageFileName = SavePhotoIfSelected(editor);
+                    SqlDatabase.UpdateDestination(id, editor.DestinationName, editor.Location, editor.Category, editor.Description, imageFileName);
                     RefreshDestinations();
                 }
                 catch (SqlException ex)
@@ -197,6 +222,26 @@ namespace MainForm
                     ShowDatabaseError(ex);
                 }
                 catch (InvalidOperationException ex)
+                {
+                    ShowDatabaseError(ex);
+                }
+                catch (IOException ex)
+                {
+                    ShowDatabaseError(ex);
+                }
+                catch (UnauthorizedAccessException ex)
+                {
+                    ShowDatabaseError(ex);
+                }
+                catch (ArgumentException ex)
+                {
+                    ShowDatabaseError(ex);
+                }
+                catch (ExternalException ex)
+                {
+                    ShowDatabaseError(ex);
+                }
+                catch (OutOfMemoryException ex)
                 {
                     ShowDatabaseError(ex);
                 }
@@ -241,6 +286,33 @@ namespace MainForm
             }
         }
 
+        private static string SavePhotoIfSelected(DestinationEditorForm editor)
+        {
+            if (string.IsNullOrWhiteSpace(editor.SelectedPhotoPath))
+            {
+                return editor.ExistingPhotoFileName;
+            }
+
+            string extension = Path.GetExtension(editor.SelectedPhotoPath);
+            if (!string.Equals(extension, ".jpg", StringComparison.OrdinalIgnoreCase) &&
+                !string.Equals(extension, ".jpeg", StringComparison.OrdinalIgnoreCase) &&
+                !string.Equals(extension, ".png", StringComparison.OrdinalIgnoreCase) &&
+                !string.Equals(extension, ".bmp", StringComparison.OrdinalIgnoreCase) &&
+                !string.Equals(extension, ".gif", StringComparison.OrdinalIgnoreCase))
+            {
+                throw new ArgumentException("Choose a JPG, PNG, BMP, or GIF image.", "editor");
+            }
+
+            using (Image image = Image.FromFile(editor.SelectedPhotoPath))
+            {
+                string fileName = Guid.NewGuid().ToString("N") + extension.ToLowerInvariant();
+                string imagesDirectory = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Images");
+                Directory.CreateDirectory(imagesDirectory);
+                File.Copy(editor.SelectedPhotoPath, Path.Combine(imagesDirectory, fileName));
+                return fileName;
+            }
+        }
+
         private DataGridViewRow GetSelectedDestination()
         {
             return dataGridView1.SelectedRows.Count == 0 ? null : dataGridView1.SelectedRows[0];
@@ -248,8 +320,8 @@ namespace MainForm
 
         private static void ShowDatabaseError(Exception exception)
         {
-            MessageBox.Show("SQL Server operation failed. Confirm SQL Server is running and the SqlServer connection string in App.config is correct.\r\n\r\n" +
-                exception.Message, "Destination database", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            MessageBox.Show("The destination operation failed. Confirm SQL Server is running, the SqlServer connection string is correct, and any selected photo is a valid image in a writable location.\r\n\r\n" +
+                exception.Message, "Destination operation", MessageBoxButtons.OK, MessageBoxIcon.Error);
         }
 
         private void textBox1_TextChanged(object sender, EventArgs e)

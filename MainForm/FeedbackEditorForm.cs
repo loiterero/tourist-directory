@@ -8,11 +8,15 @@ namespace MainForm
     internal sealed class FeedbackEditorForm : Form
     {
         private readonly TextBox _destination = new TextBox();
+        private readonly TextBox _visitorName = new TextBox();
+        private readonly TextBox _contactNumber = new TextBox();
         private readonly NumericUpDown _rating = new NumericUpDown();
         private readonly TextBox _tags = new TextBox();
         private readonly TextBox _comment = new TextBox();
 
         public string Destination { get { return _destination.Text.Trim(); } }
+        public string VisitorName { get { return _visitorName.Text.Trim(); } }
+        public string ContactNumber { get { return _contactNumber.Text.Trim(); } }
         public int Rating { get { return Decimal.ToInt32(_rating.Value); } }
         public string[] Tags
         {
@@ -27,7 +31,8 @@ namespace MainForm
         }
         public string Comment { get { return _comment.Text.Trim(); } }
 
-        public FeedbackEditorForm(string destination, int rating, string tags, string comment)
+        public FeedbackEditorForm(string destination, string visitorName, string contactNumber,
+            int rating, string tags, string comment)
         {
             Text = "Edit saved feedback";
             StartPosition = FormStartPosition.CenterParent;
@@ -35,7 +40,7 @@ namespace MainForm
             MaximizeBox = false;
             MinimizeBox = false;
             ShowInTaskbar = false;
-            ClientSize = new Size(480, 340);
+            ClientSize = new Size(480, 450);
             BackColor = Color.FromArgb(243, 235, 221);
             Font = new Font("Segoe UI", 9.5F);
 
@@ -44,25 +49,33 @@ namespace MainForm
                 Dock = DockStyle.Fill,
                 Padding = new Padding(16),
                 ColumnCount = 2,
-                RowCount = 5,
+                RowCount = 7,
                 BackColor = BackColor
             };
             layout.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 105F));
             layout.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100F));
             layout.RowStyles.Add(new RowStyle(SizeType.Absolute, 38F));
             layout.RowStyles.Add(new RowStyle(SizeType.Absolute, 38F));
-            layout.RowStyles.Add(new RowStyle(SizeType.Absolute, 50F));
+            layout.RowStyles.Add(new RowStyle(SizeType.Absolute, 38F));
+            layout.RowStyles.Add(new RowStyle(SizeType.Absolute, 38F));
+            layout.RowStyles.Add(new RowStyle(SizeType.Absolute, 38F));
             layout.RowStyles.Add(new RowStyle(SizeType.Percent, 100F));
             layout.RowStyles.Add(new RowStyle(SizeType.Absolute, 44F));
             Controls.Add(layout);
 
             AddField(layout, "Destination", _destination, 0, destination, false);
-            AddField(layout, "Rating (1-5)", _rating, 1, null, false);
+            AddField(layout, "Visitor name", _visitorName, 1, visitorName, false);
+            _visitorName.MaxLength = 150;
+            _visitorName.KeyPress += (sender, args) => VisitorInputValidation.RestrictNameKeyPress(args);
+            AddField(layout, "Contact number", _contactNumber, 2, contactNumber, false);
+            _contactNumber.MaxLength = 11;
+            _contactNumber.KeyPress += (sender, args) => VisitorInputValidation.RestrictContactKeyPress(args);
+            AddField(layout, "Rating (1-5)", _rating, 3, null, false);
             _rating.Minimum = 1;
             _rating.Maximum = 5;
             _rating.Value = Math.Max(1, Math.Min(5, rating));
-            AddField(layout, "Tags", _tags, 2, tags, false);
-            AddField(layout, "Comment", _comment, 3, comment, true);
+            AddField(layout, "Tags", _tags, 4, tags, false);
+            AddField(layout, "Comment", _comment, 5, comment, true);
 
             var buttons = new FlowLayoutPanel { Dock = DockStyle.Fill, FlowDirection = FlowDirection.RightToLeft };
             var save = new Button
@@ -79,7 +92,7 @@ namespace MainForm
             save.Click += Save_Click;
             buttons.Controls.Add(save);
             buttons.Controls.Add(cancel);
-            layout.Controls.Add(buttons, 0, 4);
+            layout.Controls.Add(buttons, 0, 6);
             layout.SetColumnSpan(buttons, 2);
             AcceptButton = save;
             CancelButton = cancel;
@@ -112,6 +125,13 @@ namespace MainForm
             if (string.IsNullOrWhiteSpace(Destination))
             {
                 MessageBox.Show(this, "Destination is required.", "Check feedback", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
+            if (!VisitorInputValidation.IsLettersAndSpaces(VisitorName) || !VisitorInputValidation.IsElevenDigits(ContactNumber))
+            {
+                MessageBox.Show(this, "Use letters and spaces only for the visitor name, and enter exactly 11 contact digits.",
+                    "Invalid feedback details", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
 

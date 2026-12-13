@@ -33,6 +33,10 @@
             this.tlpDestinationCard = new System.Windows.Forms.TableLayoutPanel();
             this.tlpFeedbackContent = new System.Windows.Forms.TableLayoutPanel();
             this.tlpPickers = new System.Windows.Forms.TableLayoutPanel();
+            this.lblVisitorName = new System.Windows.Forms.Label();
+            this.lblContactNumber = new System.Windows.Forms.Label();
+            this.txtVisitorName = new System.Windows.Forms.TextBox();
+            this.txtContactNumber = new System.Windows.Forms.TextBox();
             this.flowLayoutPanelButtons = new System.Windows.Forms.FlowLayoutPanel();
             this.pnlMain = new System.Windows.Forms.Label();
             this.lblReviews = new System.Windows.Forms.Label();
@@ -436,12 +440,36 @@
             this.tlpPickers.ColumnCount = 2;
             this.tlpPickers.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 70F));
             this.tlpPickers.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 30F));
-            this.tlpPickers.RowCount = 2;
+            this.tlpPickers.RowCount = 4;
             this.tlpPickers.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 24F));
-            this.tlpPickers.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            this.tlpPickers.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 34F));
+            this.tlpPickers.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 24F));
+            this.tlpPickers.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 34F));
             this.tlpPickers.Dock = System.Windows.Forms.DockStyle.Fill;
             this.tlpPickers.Margin = new System.Windows.Forms.Padding(0);
             this.tlpPickers.Name = "tlpPickers";
+            this.lblVisitorName.Text = "Visitor name";
+            this.lblVisitorName.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.lblVisitorName.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.lblVisitorName.Font = new System.Drawing.Font("Cambria", 10.2F, System.Drawing.FontStyle.Bold);
+            this.lblVisitorName.Margin = new System.Windows.Forms.Padding(0);
+            this.lblVisitorName.Name = "lblVisitorName";
+            this.lblContactNumber.Text = "Contact number";
+            this.lblContactNumber.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.lblContactNumber.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.lblContactNumber.Font = new System.Drawing.Font("Cambria", 10.2F, System.Drawing.FontStyle.Bold);
+            this.lblContactNumber.Margin = new System.Windows.Forms.Padding(0);
+            this.lblContactNumber.Name = "lblContactNumber";
+            this.txtVisitorName.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.txtVisitorName.MaxLength = 150;
+            this.txtVisitorName.Name = "txtVisitorName";
+            this.txtContactNumber.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.txtContactNumber.MaxLength = 11;
+            this.txtContactNumber.Name = "txtContactNumber";
+            this.tlpPickers.Controls.Add(this.lblVisitorName, 0, 2);
+            this.tlpPickers.Controls.Add(this.lblContactNumber, 1, 2);
+            this.tlpPickers.Controls.Add(this.txtVisitorName, 0, 3);
+            this.tlpPickers.Controls.Add(this.txtContactNumber, 1, 3);
             // 
             // flowLayoutPanelButtons
             // 
@@ -460,7 +488,7 @@
             this.tlpFeedbackContent.RowCount = 8;
             this.tlpFeedbackContent.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 26F));
             this.tlpFeedbackContent.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 58F));
-            this.tlpFeedbackContent.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 60F));
+            this.tlpFeedbackContent.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 120F));
             this.tlpFeedbackContent.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 28F));
             this.tlpFeedbackContent.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 42F));
             this.tlpFeedbackContent.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 28F));
@@ -538,6 +566,10 @@
             private System.Windows.Forms.TableLayoutPanel tlpDestinationCard;
             private System.Windows.Forms.TableLayoutPanel tlpFeedbackContent;
             private System.Windows.Forms.TableLayoutPanel tlpPickers;
+            private System.Windows.Forms.Label lblVisitorName;
+            private System.Windows.Forms.Label lblContactNumber;
+            private System.Windows.Forms.TextBox txtVisitorName;
+            private System.Windows.Forms.TextBox txtContactNumber;
             private System.Windows.Forms.FlowLayoutPanel flowLayoutPanelButtons;
             private System.Windows.Forms.Label pnlMain;
             private System.Windows.Forms.Label lblReviews;

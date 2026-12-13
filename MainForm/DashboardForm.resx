@@ -136,10 +136,6 @@
   <data name="tlpSearch.Location" type="System.Drawing.Point, System.Drawing">
     <value>12, 12</value>
   </data>
-  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
-  <data name="destinationCard7.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>4, 4, 4, 4</value>
-  </data>
   <data name="&gt;&gt;tlpRegistrationFields.ZOrder" xml:space="preserve">
     <value>0</value>
   </data>
@@ -6139,8 +6135,8 @@
   <data name="destinationCard4.TabIndex" type="System.Int32, mscorlib">
     <value>3</value>
   </data>
-  <data name="tlpDashboard.Location" type="System.Drawing.Point, System.Drawing">
-    <value>0, 0</value>
+  <data name="destinationCard6.Location" type="System.Drawing.Point, System.Drawing">
+    <value>227, 736</value>
   </data>
   <data name="pnlDestinationDetails.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
@@ -6163,8 +6159,8 @@
   <data name="nudGuests.TabIndex" type="System.Int32, mscorlib">
     <value>4</value>
   </data>
-  <data name="destinationCard2.Location" type="System.Drawing.Point, System.Drawing">
-    <value>227, 4</value>
+  <data name="lblDetailsTrivia.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 482</value>
   </data>
   <data name="lblRegTitle.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
@@ -17843,9 +17839,7 @@
         UC2m7GxJK9QRYiwvmBtewBAsGvqDa+wsb62ynpqUsb5Cbk2KJrcEWFiLZjzPI8+KmTSY3uoi2fkf/9k=
 </value>
   </data>
-  <data name="destinationCard9.TabIndex" type="System.Int32, mscorlib">
-    <value>8</value>
-  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
   <data name="tlpRegistrationFields.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
     <value>Fill</value>
   </data>
@@ -17912,8 +17906,8 @@
   <data name="destinationCard13.Size" type="System.Drawing.Size, System.Drawing">
     <value>215, 175</value>
   </data>
-  <data name="&gt;&gt;lblDetailsName.Name" xml:space="preserve">
-    <value>lblDetailsName</value>
+  <data name="&gt;&gt;dtpVisitDate.Name" xml:space="preserve">
+    <value>dtpVisitDate</value>
   </data>
   <data name="&gt;&gt;numGuests.Parent" xml:space="preserve">
     <value>tlpRegistrationFields</value>
@@ -17975,8 +17969,8 @@
   <data name="&gt;&gt;lblDetailsLocation.Name" xml:space="preserve">
     <value>lblDetailsLocation</value>
   </data>
-  <data name="dtpVisitDate.Size" type="System.Drawing.Size, System.Drawing">
-    <value>225, 31</value>
+  <data name="&gt;&gt;flpCatalog.Type" xml:space="preserve">
+    <value>System.Windows.Forms.FlowLayoutPanel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;btnSearch.ZOrder" xml:space="preserve">
     <value>1</value>
@@ -19296,23 +19290,20 @@
   <data name="&gt;&gt;destinationCard6.Parent" xml:space="preserve">
     <value>flpCatalog</value>
   </data>
+  <data name="&gt;&gt;pnlDestinationDetails.Name" xml:space="preserve">
+    <value>pnlDestinationDetails</value>
+  </data>
   <data name="&gt;&gt;btnCloseDetails.Type" xml:space="preserve">
     <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;txtContact.Name" xml:space="preserve">
     <value>txtContact</value>
   </data>
-  <data name="tlpSearch.TabIndex" type="System.Int32, mscorlib">
-    <value>0</value>
-  </data>
   <data name="&gt;&gt;destinationCard7.Parent" xml:space="preserve">
     <value>flpCatalog</value>
   </data>
   <data name="destinationCard11.Location" type="System.Drawing.Point, System.Drawing">
     <value>4, 370</value>
-  </data>
-  <data name="lblDetailsTrivia.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 482</value>
   </data>
   <data name="txtSearch.Font" type="System.Drawing.Font, System.Drawing">
     <value>Cambria, 12pt</value>
@@ -30357,6 +30348,9 @@
   <data name="destinationCard14.Size" type="System.Drawing.Size, System.Drawing">
     <value>215, 175</value>
   </data>
+  <data name="&gt;&gt;lblDetailsTrivia.Parent" xml:space="preserve">
+    <value>tlpDetails</value>
+  </data>
   <data name="tlpDetails.LayoutSettings" type="System.Windows.Forms.TableLayoutSettings, System.Windows.Forms">
     <value>&lt;?xml version="1.0" encoding="utf-16"?&gt;&lt;TableLayoutSettings&gt;&lt;Controls&gt;&lt;Control Name="lblDetailsName" Row="0" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="lblDetailsLocation" Row="1" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="lblDetailsDescription" Row="2" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="lblDetailsTrivia" Row="3" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="btnCloseDetails" Row="4" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;/Controls&gt;&lt;Columns Styles="Percent,100" /&gt;&lt;Rows Styles="Absolute,44,Absolute,54,Percent,100,Absolute,40" /&gt;&lt;/TableLayoutSettings&gt;</value>
   </data>
@@ -30378,8 +30372,8 @@
   <data name="lblCatalog.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
-  <data name="destinationCard14.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>4, 4, 4, 4</value>
+  <data name="lblRegTitle.Size" type="System.Drawing.Size, System.Drawing">
+    <value>495, 23</value>
   </data>
   <data name="&gt;&gt;destinationCard10.Name" xml:space="preserve">
     <value>destinationCard10</value>
@@ -30414,8 +30408,8 @@
   <data name="&gt;&gt;flpCatalog.ZOrder" xml:space="preserve">
     <value>1</value>
   </data>
-  <data name="destinationCard9.Size" type="System.Drawing.Size, System.Drawing">
-    <value>280, 240</value>
+  <data name="destinationCard9.TabIndex" type="System.Int32, mscorlib">
+    <value>8</value>
   </data>
   <data name="&gt;&gt;lblCatalog.Parent" xml:space="preserve">
     <value>tlpDashboard</value>
@@ -30453,17 +30447,14 @@
   <data name="destinationCard7.TabIndex" type="System.Int32, mscorlib">
     <value>6</value>
   </data>
-  <data name="&gt;&gt;dtpVisitDate.Name" xml:space="preserve">
-    <value>dtpVisitDate</value>
-  </data>
   <data name="lblDetailsName.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
   </data>
   <data name="&gt;&gt;destinationCard9.Parent" xml:space="preserve">
     <value>flpCatalog</value>
   </data>
-  <data name="&gt;&gt;pnlDestinationDetails.Name" xml:space="preserve">
-    <value>pnlDestinationDetails</value>
+  <data name="&gt;&gt;destinationCard7.Type" xml:space="preserve">
+    <value>MainForm.DestinationCard, MainForm, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;destinationCard10.ZOrder" xml:space="preserve">
     <value>9</value>
@@ -30498,9 +30489,6 @@
   <data name="lblDetailsDescription.Location" type="System.Drawing.Point, System.Drawing">
     <value>3, 98</value>
   </data>
-  <data name="&gt;&gt;tlpDashboard.Type" xml:space="preserve">
-    <value>System.Windows.Forms.TableLayoutPanel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
   <data name="tlpDetails.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
   </data>
@@ -30519,11 +30507,14 @@
   <data name="destinationCard11.TabIndex" type="System.Int32, mscorlib">
     <value>10</value>
   </data>
-  <data name="&gt;&gt;tlpRegistrationFields.Type" xml:space="preserve">
-    <value>System.Windows.Forms.TableLayoutPanel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  <data name="destinationCard2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>227, 4</value>
   </data>
   <data name="destinationCard11.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>4, 4, 4, 4</value>
+  </data>
+  <data name="&gt;&gt;tlpRegistrationFields.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TableLayoutPanel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="txtVisitorName.Text" xml:space="preserve">
     <value>Visitor name</value>
@@ -30557,6 +30548,9 @@
   </data>
   <data name="&gt;&gt;dtpVisitDate.Type" xml:space="preserve">
     <value>System.Windows.Forms.DateTimePicker, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="tlpDashboard.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
   </data>
   <data name="lblDetailsName.Location" type="System.Drawing.Point, System.Drawing">
     <value>3, 0</value>
@@ -31748,17 +31742,11 @@
   <data name="&gt;&gt;destinationCard6.Type" xml:space="preserve">
     <value>MainForm.DestinationCard, MainForm, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
-  <data name="destinationCard6.Location" type="System.Drawing.Point, System.Drawing">
-    <value>227, 736</value>
-  </data>
   <data name="destinationCard3.Size" type="System.Drawing.Size, System.Drawing">
     <value>280, 240</value>
   </data>
   <data name="&gt;&gt;destinationCard4.ZOrder" xml:space="preserve">
     <value>3</value>
-  </data>
-  <data name="lblRegTitle.Size" type="System.Drawing.Size, System.Drawing">
-    <value>495, 23</value>
   </data>
   <data name="lblDetailsTrivia.TabIndex" type="System.Int32, mscorlib">
     <value>3</value>
@@ -31768,6 +31756,9 @@
   </data>
   <data name="txtContact.Location" type="System.Drawing.Point, System.Drawing">
     <value>180, 42</value>
+  </data>
+  <data name="destinationCard9.Size" type="System.Drawing.Size, System.Drawing">
+    <value>280, 240</value>
   </data>
   <data name="&gt;&gt;btnRegistered.ZOrder" xml:space="preserve">
     <value>2</value>
@@ -31829,8 +31820,8 @@
   <data name="&gt;&gt;btnCloseDetails.Parent" xml:space="preserve">
     <value>tlpDetails</value>
   </data>
-  <data name="&gt;&gt;destinationCard7.Type" xml:space="preserve">
-    <value>MainForm.DestinationCard, MainForm, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  <data name="tlpRegistrationFields.LayoutSettings" type="System.Windows.Forms.TableLayoutSettings, System.Windows.Forms">
+    <value>&lt;?xml version="1.0" encoding="utf-16"?&gt;&lt;TableLayoutSettings&gt;&lt;Controls&gt;&lt;Control Name="lblRegTitle" Row="0" RowSpan="1" Column="0" ColumnSpan="4" /&gt;&lt;Control Name="txtVisitorName" Row="1" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="txtContact" Row="1" RowSpan="1" Column="1" ColumnSpan="1" /&gt;&lt;Control Name="dtpVisitDate" Row="1" RowSpan="1" Column="2" ColumnSpan="1" /&gt;&lt;Control Name="numGuests" Row="1" RowSpan="1" Column="3" ColumnSpan="1" /&gt;&lt;/Controls&gt;&lt;Columns Styles="Percent,34,Percent,28,Percent,25,Percent,13" /&gt;&lt;Rows Styles="Absolute,26,Percent,100" /&gt;&lt;/TableLayoutSettings&gt;</value>
   </data>
   <data name="destinationCard1.Location" type="System.Drawing.Point, System.Drawing">
     <value>4, 4</value>
@@ -40859,6 +40850,9 @@
   <data name="$this.Font" type="System.Drawing.Font, System.Drawing">
     <value>Cambria, 8.25pt</value>
   </data>
+  <data name="destinationCard14.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 4, 4, 4</value>
+  </data>
   <data name="&gt;&gt;txtContact.Type" xml:space="preserve">
     <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
@@ -40895,17 +40889,20 @@
   <data name="btnRegistered.Text" xml:space="preserve">
     <value>Registered visitors</value>
   </data>
-  <data name="$this.Text" xml:space="preserve">
-    <value>DashboardForm</value>
+  <data name="destinationCard7.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 4, 4, 4</value>
   </data>
-  <data name="tlpRegistrationFields.LayoutSettings" type="System.Windows.Forms.TableLayoutSettings, System.Windows.Forms">
-    <value>&lt;?xml version="1.0" encoding="utf-16"?&gt;&lt;TableLayoutSettings&gt;&lt;Controls&gt;&lt;Control Name="lblRegTitle" Row="0" RowSpan="1" Column="0" ColumnSpan="4" /&gt;&lt;Control Name="txtVisitorName" Row="1" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="txtContact" Row="1" RowSpan="1" Column="1" ColumnSpan="1" /&gt;&lt;Control Name="dtpVisitDate" Row="1" RowSpan="1" Column="2" ColumnSpan="1" /&gt;&lt;Control Name="numGuests" Row="1" RowSpan="1" Column="3" ColumnSpan="1" /&gt;&lt;/Controls&gt;&lt;Columns Styles="Percent,34,Percent,28,Percent,25,Percent,13" /&gt;&lt;Rows Styles="Absolute,26,Percent,100" /&gt;&lt;/TableLayoutSettings&gt;</value>
+  <data name="&gt;&gt;tlpDashboard.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TableLayoutPanel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;destinationCard3.Name" xml:space="preserve">
     <value>destinationCard3</value>
   </data>
   <data name="&gt;&gt;destinationCard7.ZOrder" xml:space="preserve">
     <value>6</value>
+  </data>
+  <data name="dtpVisitDate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>225, 31</value>
   </data>
   <data name="&gt;&gt;tlpSearch.ZOrder" xml:space="preserve">
     <value>0</value>
@@ -40931,6 +40928,9 @@
   <data name="&gt;&gt;btnRegistered.Type" xml:space="preserve">
     <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
+  <data name="&gt;&gt;lblDetailsName.Name" xml:space="preserve">
+    <value>lblDetailsName</value>
+  </data>
   <data name="&gt;&gt;destinationCard2.Name" xml:space="preserve">
     <value>destinationCard2</value>
   </data>
@@ -40955,8 +40955,8 @@
   <data name="txtSearch.Size" type="System.Drawing.Size, System.Drawing">
     <value>570, 28</value>
   </data>
-  <data name="&gt;&gt;lblDetailsDescription.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  <data name="tlpSearch.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
   </data>
   <data name="destinationCard10.Photo" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -47665,11 +47665,8 @@
   <data name="destinationCard1.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
   </data>
-  <data name="&gt;&gt;flpCatalog.Type" xml:space="preserve">
-    <value>System.Windows.Forms.FlowLayoutPanel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;destinationCard13.Name" xml:space="preserve">
-    <value>destinationCard13</value>
+  <data name="txtContact.Multiline" type="System.Boolean, mscorlib">
+    <value>True</value>
   </data>
   <data name="lblCatalog.TabIndex" type="System.Int32, mscorlib">
     <value>5</value>
@@ -47680,20 +47677,23 @@
   <data name="lblRegTitle.Text" xml:space="preserve">
     <value>Visitor registration (fill in, then press Register on a card)</value>
   </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>DashboardForm</value>
+  </data>
   <data name="nudGuests.Size" type="System.Drawing.Size, System.Drawing">
     <value>101, 31</value>
   </data>
   <data name="&gt;&gt;destinationCard10.Parent" xml:space="preserve">
     <value>flpCatalog</value>
   </data>
-  <data name="txtContact.Multiline" type="System.Boolean, mscorlib">
-    <value>True</value>
+  <data name="&gt;&gt;destinationCard13.Name" xml:space="preserve">
+    <value>destinationCard13</value>
   </data>
   <data name="destinationCard10.Size" type="System.Drawing.Size, System.Drawing">
     <value>280, 240</value>
   </data>
-  <data name="&gt;&gt;lblDetailsTrivia.Parent" xml:space="preserve">
-    <value>tlpDetails</value>
+  <data name="&gt;&gt;lblDetailsDescription.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="destinationCard5.Photo" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>

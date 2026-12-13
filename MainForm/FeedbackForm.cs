@@ -27,6 +27,8 @@ namespace MainForm
             Disposed += (sender, args) => ReplaceDestinationPhoto(null);
             btnAdd.Click += btnAdd_Click;
             button1.Click += button1_Click;
+            txtVisitorName.KeyPress += (sender, args) => VisitorInputValidation.RestrictNameKeyPress(args);
+            txtContactNumber.KeyPress += (sender, args) => VisitorInputValidation.RestrictContactKeyPress(args);
             textBox1.Enter += textBox1_Enter;
             textBox1.Leave += textBox1_Leave;
         }
@@ -149,6 +151,24 @@ namespace MainForm
                 return;
             }
 
+            string visitorName = txtVisitorName.Text.Trim();
+            string contactNumber = txtContactNumber.Text.Trim();
+            if (!VisitorInputValidation.IsLettersAndSpaces(visitorName))
+            {
+                MessageBox.Show(this, "Use letters and spaces only for the visitor name.", "Invalid visitor name",
+                    MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                txtVisitorName.Focus();
+                return;
+            }
+
+            if (!VisitorInputValidation.IsElevenDigits(contactNumber))
+            {
+                MessageBox.Show(this, "Enter exactly 11 digits for the contact number.", "Invalid contact number",
+                    MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                txtContactNumber.Focus();
+                return;
+            }
+
             int rating = _ratingPicker.SelectedIndex + 1;
             string[] tags = new[] { chkInfo, chkAccess, chkClean, chkStaff, chkCrowded }
                 .Where(checkBox => checkBox.Checked)
@@ -158,7 +178,9 @@ namespace MainForm
 
             try
             {
-                new MongoFeedbackRepository().Add(destination, rating, tags, comment);
+                new MongoFeedbackRepository().Add(destination, visitorName, contactNumber, rating, tags, comment);
+                txtVisitorName.Clear();
+                txtContactNumber.Clear();
                 textBox1.Clear();
                 ResetTags();
                 LoadFeedback();

@@ -60,8 +60,12 @@ namespace MainForm
 
             AddField(layout, "Visitor", _visitorName, 1);
             _visitorName.Text = visitorName;
+            _visitorName.MaxLength = 150;
+            _visitorName.KeyPress += (sender, args) => VisitorInputValidation.RestrictNameKeyPress(args);
             AddField(layout, "Contact number", _contact, 2);
             _contact.Text = contactNumber;
+            _contact.MaxLength = 11;
+            _contact.KeyPress += (sender, args) => VisitorInputValidation.RestrictContactKeyPress(args);
             AddField(layout, "Visit date", _visitDate, 3);
             _visitDate.Format = DateTimePickerFormat.Short;
             _visitDate.Value = visitDate < _visitDate.MinDate ? DateTime.Today : visitDate;
@@ -115,9 +119,16 @@ namespace MainForm
                 return;
             }
 
-            if (VisitorName.Length > 150 || ContactNumber.Length > 50 || Status.Length > 30)
+            if (!VisitorInputValidation.IsLettersAndSpaces(VisitorName) || !VisitorInputValidation.IsElevenDigits(ContactNumber))
             {
-                MessageBox.Show(this, "Visitor name must be at most 150 characters, contact number 50, and status 30.",
+                MessageBox.Show(this, "Use letters and spaces only for the visitor name, and enter exactly 11 contact digits.",
+                    "Invalid registration details", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
+            if (VisitorName.Length > 150 || Status.Length > 30)
+            {
+                MessageBox.Show(this, "Visitor name must be at most 150 characters and status 30.",
                     "Registration details too long", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }

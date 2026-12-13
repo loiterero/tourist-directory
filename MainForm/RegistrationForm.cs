@@ -22,10 +22,17 @@ namespace MainForm
             try
             {
                 DataTable registrations = SqlDatabase.GetVisitorRegistrations();
+                registrations.Columns.Add("DisplayId", typeof(int));
+                for (int index = 0; index < registrations.Rows.Count; index++)
+                {
+                    registrations.Rows[index]["DisplayId"] = index + 1;
+                }
                 dgvRegistrations.DataSource = registrations;
                 if (dgvRegistrations.Columns.Contains("Id"))
                 {
-                    dgvRegistrations.Columns["Id"].HeaderText = "ID";
+                    dgvRegistrations.Columns["Id"].Visible = false;
+                    dgvRegistrations.Columns["DisplayId"].HeaderText = "ID";
+                    dgvRegistrations.Columns["DisplayId"].DisplayIndex = 0;
                     dgvRegistrations.Columns["DestinationId"].Visible = false;
                     dgvRegistrations.Columns["VisitorName"].HeaderText = "Visitor";
                     dgvRegistrations.Columns["ContactNumber"].HeaderText = "Contact number";
