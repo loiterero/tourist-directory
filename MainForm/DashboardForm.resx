@@ -121,8 +121,8 @@
   <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
     <value>718, 505</value>
   </data>
-  <data name="&gt;&gt;nudGuests.Name" xml:space="preserve">
-    <value>nudGuests</value>
+  <data name="&gt;&gt;pnlRegistration.Name" xml:space="preserve">
+    <value>pnlRegistration</value>
   </data>
   <data name="&gt;&gt;txtVisitorName.Parent" xml:space="preserve">
     <value>pnlRegistration</value>
@@ -153,9 +153,6 @@
   <data name="destinationCard9.Location" type="System.Drawing.Point, System.Drawing">
     <value>450, 370</value>
   </data>
-  <data name="destinationCard2.Location" type="System.Drawing.Point, System.Drawing">
-    <value>227, 4</value>
-  </data>
   <data name="destinationCard2.Size" type="System.Drawing.Size, System.Drawing">
     <value>215, 175</value>
   </data>
@@ -183,11 +180,8 @@
   <data name="flpCatalog.Size" type="System.Drawing.Size, System.Drawing">
     <value>686, 309</value>
   </data>
-  <data name="pnlRegistration.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Left, Right</value>
-  </data>
   <data name="&gt;&gt;lblCatalog.ZOrder" xml:space="preserve">
-    <value>1</value>
+    <value>2</value>
   </data>
   <data name="&gt;&gt;destinationCard2.Name" xml:space="preserve">
     <value>destinationCard2</value>
@@ -215,6 +209,9 @@
   </data>
   <data name="dtpVisitDate.CalendarFont" type="System.Drawing.Font, System.Drawing">
     <value>Cambria, 27pt</value>
+  </data>
+  <data name="&gt;&gt;numGuests.Type" xml:space="preserve">
+    <value>System.Windows.Forms.NumericUpDown, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="destinationCard8.Location" type="System.Drawing.Point, System.Drawing">
     <value>4, 553</value>
@@ -246,6 +243,12 @@
   <data name="&gt;&gt;btnSearch.Name" xml:space="preserve">
     <value>btnSearch</value>
   </data>
+  <data name="destinationCard10.Location" type="System.Drawing.Point, System.Drawing">
+    <value>227, 370</value>
+  </data>
+  <data name="&gt;&gt;txtSearch.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
   <data name="destinationCard3.TabIndex" type="System.Int32, mscorlib">
     <value>2</value>
   </data>
@@ -257,9 +260,6 @@
   </data>
   <data name="&gt;&gt;destinationCard7.ZOrder" xml:space="preserve">
     <value>10</value>
-  </data>
-  <data name="&gt;&gt;pnlRegistration.Name" xml:space="preserve">
-    <value>pnlRegistration</value>
   </data>
   <data name="&gt;&gt;destinationCard11.ZOrder" xml:space="preserve">
     <value>6</value>
@@ -273,17 +273,14 @@
   <data name="&gt;&gt;destinationCard1.Parent" xml:space="preserve">
     <value>flpCatalog</value>
   </data>
-  <data name="destinationCard1.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>4, 4, 4, 4</value>
-  </data>
   <data name="&gt;&gt;destinationCard9.Parent" xml:space="preserve">
     <value>flpCatalog</value>
   </data>
   <data name="lblRegTitle.Location" type="System.Drawing.Point, System.Drawing">
     <value>12, 8</value>
   </data>
-  <data name="&gt;&gt;destinationCard9.ZOrder" xml:space="preserve">
-    <value>8</value>
+  <data name="&gt;&gt;nudGuests.Name" xml:space="preserve">
+    <value>nudGuests</value>
   </data>
   <data name="&gt;&gt;$this.Name" xml:space="preserve">
     <value>DashboardForm</value>
@@ -299,6 +296,9 @@
   </data>
   <data name="lblRegTitle.Font" type="System.Drawing.Font, System.Drawing">
     <value>Cambria, 12pt</value>
+  </data>
+  <data name="btnRegistered.Location" type="System.Drawing.Point, System.Drawing">
+    <value>520, 146</value>
   </data>
   <data name="&gt;&gt;destinationCard12.Parent" xml:space="preserve">
     <value>flpCatalog</value>
@@ -336,6 +336,9 @@
   <data name="destinationCard14.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>4, 4, 4, 4</value>
   </data>
+  <data name="&gt;&gt;destinationCard5.Parent" xml:space="preserve">
+    <value>flpCatalog</value>
+  </data>
   <data name="destinationCard6.TabIndex" type="System.Int32, mscorlib">
     <value>5</value>
   </data>
@@ -351,8 +354,8 @@
   <data name="txtVisitorName.Size" type="System.Drawing.Size, System.Drawing">
     <value>160, 27</value>
   </data>
-  <data name="destinationCard7.Size" type="System.Drawing.Size, System.Drawing">
-    <value>215, 175</value>
+  <data name="flpCatalog.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Bottom, Left, Right</value>
   </data>
   <data name="&gt;&gt;destinationCard1.Name" xml:space="preserve">
     <value>destinationCard1</value>
@@ -369,11 +372,14 @@
   <data name="&gt;&gt;destinationCard3.ZOrder" xml:space="preserve">
     <value>2</value>
   </data>
-  <data name="lblRegTitle.Size" type="System.Drawing.Size, System.Drawing">
-    <value>495, 23</value>
+  <data name="&gt;&gt;numGuests.Parent" xml:space="preserve">
+    <value>pnlRegistration</value>
   </data>
   <data name="&gt;&gt;lblRegTitle.Type" xml:space="preserve">
     <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="btnRegistered.Size" type="System.Drawing.Size, System.Drawing">
+    <value>180, 34</value>
   </data>
   <data name="&gt;&gt;destinationCard1.Type" xml:space="preserve">
     <value>MainForm.DestinationCard, MainForm, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
@@ -385,7 +391,7 @@
     <value>Cambria, 12pt</value>
   </data>
   <data name="&gt;&gt;btnSearch.ZOrder" xml:space="preserve">
-    <value>3</value>
+    <value>4</value>
   </data>
   <data name="dtpVisitDate.TabIndex" type="System.Int32, mscorlib">
     <value>3</value>
@@ -396,8 +402,8 @@
   <data name="&gt;&gt;destinationCard13.Name" xml:space="preserve">
     <value>destinationCard13</value>
   </data>
-  <data name="btnSearch.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Cambria, 12pt</value>
+  <data name="destinationCard8.Size" type="System.Drawing.Size, System.Drawing">
+    <value>215, 175</value>
   </data>
   <data name="&gt;&gt;destinationCard2.Parent" xml:space="preserve">
     <value>flpCatalog</value>
@@ -414,17 +420,17 @@
   <data name="&gt;&gt;txtVisitorName.Type" xml:space="preserve">
     <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="destinationCard2.TabIndex" type="System.Int32, mscorlib">
-    <value>1</value>
-  </data>
   <data name="&gt;&gt;destinationCard14.ZOrder" xml:space="preserve">
     <value>3</value>
+  </data>
+  <data name="nudGuests.Location" type="System.Drawing.Point, System.Drawing">
+    <value>575, 42</value>
   </data>
   <data name="&gt;&gt;txtSearch.Parent" xml:space="preserve">
     <value>$this</value>
   </data>
-  <data name="&gt;&gt;dtpVisitDate.Name" xml:space="preserve">
-    <value>dtpVisitDate</value>
+  <data name="destinationCard4.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 4, 4, 4</value>
   </data>
   <data name="$this.Font" type="System.Drawing.Font, System.Drawing">
     <value>Cambria, 8.25pt</value>
@@ -444,6 +450,9 @@
   <data name="&gt;&gt;nudGuests.ZOrder" xml:space="preserve">
     <value>0</value>
   </data>
+  <data name="&gt;&gt;btnRegistered.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
   <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
     <value>8, 16</value>
   </data>
@@ -456,8 +465,8 @@
   <data name="&gt;&gt;destinationCard2.ZOrder" xml:space="preserve">
     <value>1</value>
   </data>
-  <data name="flpCatalog.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Bottom, Left, Right</value>
+  <data name="&gt;&gt;numGuests.ZOrder" xml:space="preserve">
+    <value>0</value>
   </data>
   <data name="lblRegTitle.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
@@ -477,6 +486,9 @@
   <data name="dtpVisitDate.Font" type="System.Drawing.Font, System.Drawing">
     <value>Cambria, 12pt</value>
   </data>
+  <data name="numGuests.Location" type="System.Drawing.Point, System.Drawing">
+    <value>765, 42</value>
+  </data>
   <data name="destinationCard11.Size" type="System.Drawing.Size, System.Drawing">
     <value>215, 175</value>
   </data>
@@ -492,14 +504,23 @@
   <data name="&gt;&gt;destinationCard8.Type" xml:space="preserve">
     <value>MainForm.DestinationCard, MainForm, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
+  <data name="btnSearch.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 0</value>
+  </data>
   <data name="&gt;&gt;$this.Type" xml:space="preserve">
     <value>System.Windows.Forms.Form, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="dtpVisitDate.Location" type="System.Drawing.Point, System.Drawing">
     <value>344, 43</value>
   </data>
+  <data name="&gt;&gt;destinationCard13.Parent" xml:space="preserve">
+    <value>flpCatalog</value>
+  </data>
   <data name="txtSearch.Text" xml:space="preserve">
     <value>Search destinations by name, location or category</value>
+  </data>
+  <data name="txtContact.Location" type="System.Drawing.Point, System.Drawing">
+    <value>180, 42</value>
   </data>
   <data name="txtContact.Text" xml:space="preserve">
     <value>Contact number</value>
@@ -513,8 +534,8 @@
   <data name="destinationCard7.TabIndex" type="System.Int32, mscorlib">
     <value>6</value>
   </data>
-  <data name="txtSearch.Multiline" type="System.Boolean, mscorlib">
-    <value>True</value>
+  <data name="&gt;&gt;btnRegistered.Name" xml:space="preserve">
+    <value>btnRegistered</value>
   </data>
   <data name="destinationCard6.Size" type="System.Drawing.Size, System.Drawing">
     <value>215, 175</value>
@@ -543,8 +564,8 @@
   <data name="destinationCard10.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>4, 4, 4, 4</value>
   </data>
-  <data name="&gt;&gt;nudGuests.Type" xml:space="preserve">
-    <value>System.Windows.Forms.NumericUpDown, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  <data name="btnRegistered.Text" xml:space="preserve">
+    <value>Registered visitors</value>
   </data>
   <data name="&gt;&gt;destinationCard8.Parent" xml:space="preserve">
     <value>flpCatalog</value>
@@ -558,14 +579,17 @@
   <data name="destinationCard7.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>4, 4, 4, 4</value>
   </data>
+  <data name="btnRegistered.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
   <data name="btnSearch.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Right</value>
   </data>
   <data name="destinationCard1.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
   </data>
-  <data name="txtVisitorName.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Cambria, 11.25pt</value>
+  <data name="destinationCard10.Size" type="System.Drawing.Size, System.Drawing">
+    <value>215, 175</value>
   </data>
   <data name="&gt;&gt;destinationCard6.ZOrder" xml:space="preserve">
     <value>13</value>
@@ -582,6 +606,9 @@
   <data name="&gt;&gt;destinationCard13.Type" xml:space="preserve">
     <value>MainForm.DestinationCard, MainForm, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
+  <data name="destinationCard7.Size" type="System.Drawing.Size, System.Drawing">
+    <value>215, 175</value>
+  </data>
   <data name="&gt;&gt;destinationCard7.Parent" xml:space="preserve">
     <value>flpCatalog</value>
   </data>
@@ -594,11 +621,8 @@
   <data name="txtVisitorName.Location" type="System.Drawing.Point, System.Drawing">
     <value>12, 42</value>
   </data>
-  <data name="&gt;&gt;destinationCard10.Name" xml:space="preserve">
-    <value>destinationCard10</value>
-  </data>
-  <data name="nudGuests.Location" type="System.Drawing.Point, System.Drawing">
-    <value>575, 42</value>
+  <data name="destinationCard2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>227, 4</value>
   </data>
   <data name="lblCatalog.TabIndex" type="System.Int32, mscorlib">
     <value>5</value>
@@ -608,9 +632,6 @@
   </data>
   <data name="$this.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>2, 2, 2, 2</value>
-  </data>
-  <data name="$this.Location" type="System.Drawing.Point, System.Drawing">
-    <value>15, 155</value>
   </data>
   <data name="destinationCard8.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>4, 4, 4, 4</value>
@@ -658,7 +679,10 @@
     <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;txtSearch.ZOrder" xml:space="preserve">
-    <value>4</value>
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;numGuests.Name" xml:space="preserve">
+    <value>numGuests</value>
   </data>
   <data name="destinationCard13.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>4, 4, 4, 4</value>
@@ -669,20 +693,23 @@
   <data name="pnlRegistration.Location" type="System.Drawing.Point, System.Drawing">
     <value>16, 56</value>
   </data>
-  <data name="&gt;&gt;txtSearch.Type" xml:space="preserve">
-    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  <data name="pnlRegistration.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="&gt;&gt;destinationCard9.ZOrder" xml:space="preserve">
+    <value>8</value>
   </data>
   <data name="&gt;&gt;destinationCard3.Parent" xml:space="preserve">
     <value>flpCatalog</value>
   </data>
-  <data name="destinationCard10.Location" type="System.Drawing.Point, System.Drawing">
-    <value>227, 370</value>
+  <data name="&gt;&gt;nudGuests.Type" xml:space="preserve">
+    <value>System.Windows.Forms.NumericUpDown, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="&gt;&gt;destinationCard5.Parent" xml:space="preserve">
-    <value>flpCatalog</value>
+  <data name="$this.Location" type="System.Drawing.Point, System.Drawing">
+    <value>15, 155</value>
   </data>
-  <data name="pnlRegistration.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Cambria, 9.75pt, style=Bold</value>
+  <data name="numGuests.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
   </data>
   <data name="&gt;&gt;destinationCard11.Type" xml:space="preserve">
     <value>MainForm.DestinationCard, MainForm, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
@@ -693,23 +720,26 @@
   <data name="txtSearch.Location" type="System.Drawing.Point, System.Drawing">
     <value>16, 16</value>
   </data>
+  <data name="destinationCard4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>450, 553</value>
+  </data>
   <data name="pnlRegistration.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>12, 12, 12, 12</value>
   </data>
   <data name="&gt;&gt;destinationCard4.ZOrder" xml:space="preserve">
     <value>11</value>
   </data>
-  <data name="destinationCard10.Size" type="System.Drawing.Size, System.Drawing">
-    <value>215, 175</value>
+  <data name="&gt;&gt;destinationCard10.Name" xml:space="preserve">
+    <value>destinationCard10</value>
   </data>
   <data name="destinationCard14.TabIndex" type="System.Int32, mscorlib">
     <value>13</value>
   </data>
-  <data name="destinationCard4.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>4, 4, 4, 4</value>
+  <data name="txtVisitorName.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Cambria, 11.25pt</value>
   </data>
   <data name="&gt;&gt;pnlRegistration.ZOrder" xml:space="preserve">
-    <value>2</value>
+    <value>3</value>
   </data>
   <data name="destinationCard11.Location" type="System.Drawing.Point, System.Drawing">
     <value>4, 370</value>
@@ -723,8 +753,11 @@
   <data name="&gt;&gt;destinationCard10.Parent" xml:space="preserve">
     <value>flpCatalog</value>
   </data>
-  <data name="btnSearch.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>0, 0, 0, 0</value>
+  <data name="lblRegTitle.Size" type="System.Drawing.Size, System.Drawing">
+    <value>495, 23</value>
+  </data>
+  <data name="pnlRegistration.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Cambria, 9.75pt, style=Bold</value>
   </data>
   <data name="&gt;&gt;flpCatalog.Type" xml:space="preserve">
     <value>System.Windows.Forms.FlowLayoutPanel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
@@ -732,17 +765,23 @@
   <data name="&gt;&gt;destinationCard10.ZOrder" xml:space="preserve">
     <value>7</value>
   </data>
-  <data name="&gt;&gt;destinationCard13.Parent" xml:space="preserve">
-    <value>flpCatalog</value>
+  <data name="destinationCard2.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
   </data>
   <data name="&gt;&gt;dtpVisitDate.Parent" xml:space="preserve">
     <value>pnlRegistration</value>
   </data>
+  <data name="&gt;&gt;btnRegistered.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
   <data name="destinationCard4.TabIndex" type="System.Int32, mscorlib">
     <value>3</value>
   </data>
-  <data name="txtContact.Location" type="System.Drawing.Point, System.Drawing">
-    <value>180, 42</value>
+  <data name="&gt;&gt;btnRegistered.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="destinationCard1.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 4, 4, 4</value>
   </data>
   <data name="destinationCard13.Size" type="System.Drawing.Size, System.Drawing">
     <value>215, 175</value>
@@ -753,8 +792,11 @@
   <data name="&gt;&gt;destinationCard11.Parent" xml:space="preserve">
     <value>flpCatalog</value>
   </data>
-  <data name="destinationCard4.Location" type="System.Drawing.Point, System.Drawing">
-    <value>450, 553</value>
+  <data name="txtSearch.Multiline" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="&gt;&gt;dtpVisitDate.Name" xml:space="preserve">
+    <value>dtpVisitDate</value>
   </data>
   <data name="&gt;&gt;destinationCard6.Type" xml:space="preserve">
     <value>MainForm.DestinationCard, MainForm, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
@@ -762,8 +804,8 @@
   <data name="&gt;&gt;txtContact.Parent" xml:space="preserve">
     <value>pnlRegistration</value>
   </data>
-  <data name="destinationCard8.Size" type="System.Drawing.Size, System.Drawing">
-    <value>215, 175</value>
+  <data name="btnSearch.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Cambria, 12pt</value>
   </data>
   <data name="&gt;&gt;destinationCard14.Parent" xml:space="preserve">
     <value>flpCatalog</value>

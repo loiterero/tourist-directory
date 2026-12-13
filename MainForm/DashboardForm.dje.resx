@@ -119,17 +119,35 @@
   </resheader>
   <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
   <data name="txtSearch.Size" type="System.Drawing.Size, System.Drawing">
-    <value>811, 28</value>
+    <value>578, 28</value>
   </data>
   <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
   <data name="btnSearch.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
     <value>NoControl</value>
   </data>
   <data name="btnSearch.Location" type="System.Drawing.Point, System.Drawing">
-    <value>835, 16</value>
+    <value>602, 16</value>
   </data>
-  <data name="nudGuests.Location" type="System.Drawing.Point, System.Drawing">
-    <value>765, 42</value>
+  <data name="btnRegistered.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="btnRegistered.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="btnRegistered.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Cambria, 9.5pt, style=Bold</value>
+  </data>
+  <data name="btnRegistered.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="pnlRegistration.Size" type="System.Drawing.Size, System.Drawing">
+    <value>694, 80</value>
+  </data>
+  <data name="numGuests.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Cambria, 12pt</value>
+  </data>
+  <data name="numGuests.Size" type="System.Drawing.Size, System.Drawing">
+    <value>101, 31</value>
   </data>
   <data name="dtpVisitDate.Font" type="System.Drawing.Font, System.Drawing">
     <value>Cambria, 10.8pt</value>
@@ -146,49 +164,19 @@
   <data name="lblRegTitle.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
     <value>NoControl</value>
   </data>
-  <data name="pnlRegistration.Size" type="System.Drawing.Size, System.Drawing">
-    <value>927, 80</value>
-  </data>
   <data name="lblCatalog.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
     <value>NoControl</value>
   </data>
+  <data name="flpCatalog.Location" type="System.Drawing.Point, System.Drawing">
+    <value>16, 186</value>
+  </data>
   <data name="flpCatalog.Size" type="System.Drawing.Size, System.Drawing">
-    <value>927, 674</value>
-  </data>
-  <data name="destinationCard14.Location" type="System.Drawing.Point, System.Drawing">
-    <value>673, 4</value>
-  </data>
-  <data name="destinationCard13.Location" type="System.Drawing.Point, System.Drawing">
-    <value>4, 187</value>
-  </data>
-  <data name="destinationCard12.Location" type="System.Drawing.Point, System.Drawing">
-    <value>227, 187</value>
-  </data>
-  <data name="destinationCard11.Location" type="System.Drawing.Point, System.Drawing">
-    <value>450, 187</value>
-  </data>
-  <data name="destinationCard10.Location" type="System.Drawing.Point, System.Drawing">
-    <value>673, 187</value>
-  </data>
-  <data name="destinationCard9.Location" type="System.Drawing.Point, System.Drawing">
-    <value>4, 370</value>
-  </data>
-  <data name="destinationCard8.Location" type="System.Drawing.Point, System.Drawing">
-    <value>227, 370</value>
-  </data>
-  <data name="destinationCard7.Location" type="System.Drawing.Point, System.Drawing">
-    <value>450, 370</value>
-  </data>
-  <data name="destinationCard4.Location" type="System.Drawing.Point, System.Drawing">
-    <value>673, 370</value>
-  </data>
-  <data name="destinationCard5.Location" type="System.Drawing.Point, System.Drawing">
-    <value>4, 553</value>
-  </data>
-  <data name="destinationCard6.Location" type="System.Drawing.Point, System.Drawing">
-    <value>227, 553</value>
+    <value>698, 668</value>
   </data>
   <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
-    <value>959, 870</value>
+    <value>726, 870</value>
+  </data>
+  <data name="$this.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
   </data>
 </root>

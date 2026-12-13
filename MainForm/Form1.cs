@@ -15,11 +15,18 @@ namespace MainForm
         private readonly DashboardForm _dashboard = new DashboardForm();
         private readonly DestinationForm _destinations = new DestinationForm();
         private readonly FeedbackForm _feedback = new FeedbackForm();
+        private readonly RegistrationForm _registrations = new RegistrationForm();
+        private readonly SavedFeedbackForm _savedFeedback = new SavedFeedbackForm();
+
         public Form1()
         {
             InitializeComponent();
+            _dashboard.RegistrationsRequested += dashboard_RegistrationsRequested;
+            _registrations.BackToDashboard += registrations_BackToDashboard;
+            _feedback.SavedFeedbackRequested += feedback_SavedFeedbackRequested;
+            _savedFeedback.BackToFeedback += savedFeedback_BackToFeedback;
 
-            foreach (Form screen in new Form[] { _dashboard, _destinations, _feedback })
+            foreach (Form screen in new Form[] { _dashboard, _destinations, _feedback, _registrations, _savedFeedback })
             {
                 screen.TopLevel = false;                         // lets a form live inside a panel
                 screen.FormBorderStyle = FormBorderStyle.None;   // removes its title bar
@@ -33,7 +40,7 @@ namespace MainForm
 
         private void ShowScreen(Form screen, Button activeButton)
         {
-            foreach (Form f in new Form[] { _dashboard, _destinations, _feedback })
+            foreach (Form f in new Form[] { _dashboard, _destinations, _feedback, _registrations, _savedFeedback })
                 f.Visible = (f == screen);
 
             foreach (Button b in new Button[] { btnDashboard, btnDestinations, btnFeedback })
@@ -56,6 +63,28 @@ namespace MainForm
         }
 
         private void btnFeedback_Click(object sender, EventArgs e)
+        {
+            ShowScreen(_feedback, btnFeedback);
+        }
+
+        private void dashboard_RegistrationsRequested(object sender, EventArgs e)
+        {
+            _registrations.RefreshRegistrations();
+            ShowScreen(_registrations, null);
+        }
+
+        private void registrations_BackToDashboard(object sender, EventArgs e)
+        {
+            ShowScreen(_dashboard, btnDashboard);
+        }
+
+        private void feedback_SavedFeedbackRequested(object sender, EventArgs e)
+        {
+            _savedFeedback.RefreshFeedback();
+            ShowScreen(_savedFeedback, btnFeedback);
+        }
+
+        private void savedFeedback_BackToFeedback(object sender, EventArgs e)
         {
             ShowScreen(_feedback, btnFeedback);
         }

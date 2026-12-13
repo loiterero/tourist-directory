@@ -31,8 +31,9 @@
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(DashboardForm));
             this.txtSearch = new System.Windows.Forms.TextBox();
             this.btnSearch = new System.Windows.Forms.Button();
+            this.btnRegistered = new System.Windows.Forms.Button();
             this.pnlRegistration = new System.Windows.Forms.Panel();
-            this.nudGuests = new System.Windows.Forms.NumericUpDown();
+            this.numGuests = new System.Windows.Forms.NumericUpDown();
             this.dtpVisitDate = new System.Windows.Forms.DateTimePicker();
             this.txtContact = new System.Windows.Forms.TextBox();
             this.txtVisitorName = new System.Windows.Forms.TextBox();
@@ -54,7 +55,7 @@
             this.destinationCard5 = new MainForm.DestinationCard();
             this.destinationCard6 = new MainForm.DestinationCard();
             this.pnlRegistration.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.nudGuests)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.numGuests)).BeginInit();
             this.flpCatalog.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -77,25 +78,36 @@
             this.btnSearch.Name = "btnSearch";
             this.btnSearch.UseVisualStyleBackColor = false;
             // 
+            // btnRegistered
+            // 
+            resources.ApplyResources(this.btnRegistered, "btnRegistered");
+            this.btnRegistered.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(139)))), ((int)(((byte)(94)))), ((int)(((byte)(60)))));
+            this.btnRegistered.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnRegistered.FlatAppearance.BorderSize = 0;
+            this.btnRegistered.ForeColor = System.Drawing.Color.White;
+            this.btnRegistered.Name = "btnRegistered";
+            this.btnRegistered.UseVisualStyleBackColor = false;
+            this.btnRegistered.Click += new System.EventHandler(this.btnRegistered_Click);
+            // 
             // pnlRegistration
             // 
             resources.ApplyResources(this.pnlRegistration, "pnlRegistration");
             this.pnlRegistration.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(245)))), ((int)(((byte)(235)))));
             this.pnlRegistration.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.pnlRegistration.Controls.Add(this.nudGuests);
+            this.pnlRegistration.Controls.Add(this.numGuests);
             this.pnlRegistration.Controls.Add(this.dtpVisitDate);
             this.pnlRegistration.Controls.Add(this.txtContact);
             this.pnlRegistration.Controls.Add(this.txtVisitorName);
             this.pnlRegistration.Controls.Add(this.lblRegTitle);
             this.pnlRegistration.Name = "pnlRegistration";
             // 
-            // nudGuests
+            // numGuests
             // 
-            resources.ApplyResources(this.nudGuests, "nudGuests");
-            this.nudGuests.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(254)))), ((int)(((byte)(251)))));
-            this.nudGuests.ForeColor = System.Drawing.Color.Gray;
-            this.nudGuests.Name = "nudGuests";
-            this.nudGuests.Value = new decimal(new int[] {
+            resources.ApplyResources(this.numGuests, "numGuests");
+            this.numGuests.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(254)))), ((int)(((byte)(251)))));
+            this.numGuests.ForeColor = System.Drawing.Color.Gray;
+            this.numGuests.Name = "numGuests";
+            this.numGuests.Value = new decimal(new int[] {
             1,
             0,
             0,
@@ -167,6 +179,7 @@
             this.destinationCard1.DestinationName = "Destination";
             this.destinationCard1.Info = "Location - Category";
             this.destinationCard1.Name = "destinationCard1";
+            this.destinationCard1.Photo = null;
             // 
             // destinationCard2
             // 
@@ -175,6 +188,7 @@
             this.destinationCard2.DestinationName = "Destination";
             this.destinationCard2.Info = "Location - Category";
             this.destinationCard2.Name = "destinationCard2";
+            this.destinationCard2.Photo = null;
             // 
             // destinationCard3
             // 
@@ -183,6 +197,7 @@
             this.destinationCard3.DestinationName = "Destination";
             this.destinationCard3.Info = "Location - Category";
             this.destinationCard3.Name = "destinationCard3";
+            this.destinationCard3.Photo = null;
             // 
             // destinationCard14
             // 
@@ -191,6 +206,7 @@
             this.destinationCard14.DestinationName = "Destination";
             this.destinationCard14.Info = "Location - Category";
             this.destinationCard14.Name = "destinationCard14";
+            this.destinationCard14.Photo = null;
             // 
             // destinationCard13
             // 
@@ -199,6 +215,7 @@
             this.destinationCard13.DestinationName = "Destination";
             this.destinationCard13.Info = "Location - Category";
             this.destinationCard13.Name = "destinationCard13";
+            this.destinationCard13.Photo = null;
             // 
             // destinationCard12
             // 
@@ -207,6 +224,7 @@
             this.destinationCard12.DestinationName = "Destination";
             this.destinationCard12.Info = "Location - Category";
             this.destinationCard12.Name = "destinationCard12";
+            this.destinationCard12.Photo = null;
             // 
             // destinationCard11
             // 
@@ -215,6 +233,7 @@
             this.destinationCard11.DestinationName = "Destination";
             this.destinationCard11.Info = "Location - Category";
             this.destinationCard11.Name = "destinationCard11";
+            this.destinationCard11.Photo = null;
             // 
             // destinationCard10
             // 
@@ -223,6 +242,7 @@
             this.destinationCard10.DestinationName = "Destination";
             this.destinationCard10.Info = "Location - Category";
             this.destinationCard10.Name = "destinationCard10";
+            this.destinationCard10.Photo = null;
             // 
             // destinationCard9
             // 
@@ -231,6 +251,7 @@
             this.destinationCard9.DestinationName = "Destination";
             this.destinationCard9.Info = "Location - Category";
             this.destinationCard9.Name = "destinationCard9";
+            this.destinationCard9.Photo = null;
             // 
             // destinationCard8
             // 
@@ -239,6 +260,7 @@
             this.destinationCard8.DestinationName = "Destination";
             this.destinationCard8.Info = "Location - Category";
             this.destinationCard8.Name = "destinationCard8";
+            this.destinationCard8.Photo = null;
             // 
             // destinationCard7
             // 
@@ -247,6 +269,7 @@
             this.destinationCard7.DestinationName = "Destination";
             this.destinationCard7.Info = "Location - Category";
             this.destinationCard7.Name = "destinationCard7";
+            this.destinationCard7.Photo = null;
             // 
             // destinationCard4
             // 
@@ -255,6 +278,7 @@
             this.destinationCard4.DestinationName = "Destination";
             this.destinationCard4.Info = "Location - Category";
             this.destinationCard4.Name = "destinationCard4";
+            this.destinationCard4.Photo = null;
             // 
             // destinationCard5
             // 
@@ -263,6 +287,7 @@
             this.destinationCard5.DestinationName = "Destination";
             this.destinationCard5.Info = "Location - Category";
             this.destinationCard5.Name = "destinationCard5";
+            this.destinationCard5.Photo = null;
             // 
             // destinationCard6
             // 
@@ -271,6 +296,7 @@
             this.destinationCard6.DestinationName = "Destination";
             this.destinationCard6.Info = "Location - Category";
             this.destinationCard6.Name = "destinationCard6";
+            this.destinationCard6.Photo = null;
             // 
             // DashboardForm
             // 
@@ -278,6 +304,7 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(245)))), ((int)(((byte)(235)))));
             this.Controls.Add(this.flpCatalog);
+            this.Controls.Add(this.btnRegistered);
             this.Controls.Add(this.lblCatalog);
             this.Controls.Add(this.pnlRegistration);
             this.Controls.Add(this.btnSearch);
@@ -286,7 +313,7 @@
             this.Name = "DashboardForm";
             this.pnlRegistration.ResumeLayout(false);
             this.pnlRegistration.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.nudGuests)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.numGuests)).EndInit();
             this.flpCatalog.ResumeLayout(false);
             this.ResumeLayout(false);
             this.PerformLayout();
@@ -297,12 +324,13 @@
 
         private System.Windows.Forms.TextBox txtSearch;
         private System.Windows.Forms.Button btnSearch;
+        private System.Windows.Forms.Button btnRegistered;
         private System.Windows.Forms.Panel pnlRegistration;
         private System.Windows.Forms.Label lblRegTitle;
         private System.Windows.Forms.TextBox txtVisitorName;
         private System.Windows.Forms.TextBox txtContact;
         private System.Windows.Forms.DateTimePicker dtpVisitDate;
-        private System.Windows.Forms.NumericUpDown nudGuests;
+        private System.Windows.Forms.NumericUpDown numGuests;
         private System.Windows.Forms.Label lblCatalog;
         private System.Windows.Forms.FlowLayoutPanel flpCatalog;
         private DestinationCard destinationCard1;
